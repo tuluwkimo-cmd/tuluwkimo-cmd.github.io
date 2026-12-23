@@ -12,7 +12,7 @@
   {% for p in all %}{% if include.filters or p.featured %}
   <article class="case" data-group="{{ p.group }}">
     <a class="cover" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
-      <img src="{{ '/assets/img/' | append: p.cover | relative_url }}" alt="" width="1600" height="1000" loading="lazy">
+      <img src="{{ '/assets/img/' | append: p.cover | relative_url }}?v={{ site.time | date: '%s' }}" alt="" width="1600" height="1000" loading="lazy">
       {% if p.cover_note %}<span>{{ p.cover_note }}</span>{% endif %}
     </a>
     <div class="case-text">
