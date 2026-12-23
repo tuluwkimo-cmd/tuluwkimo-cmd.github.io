@@ -2,33 +2,7 @@
   'use strict';
   var root = document.documentElement;
 
-  // Light and dark
-  var themeButton = document.querySelector('.theme-btn');
-  if (themeButton) {
-    themeButton.addEventListener('click', function () {
-      var current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      var next = current === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) { /* not saved */ }
-    });
-  }
-
-  // Small-screen menu
-  var menuButton = document.querySelector('.menu-btn');
-  var nav = document.getElementById('nav');
-  function setMenu(open) {
-    nav.classList.toggle('open', open);
-    menuButton.setAttribute('aria-expanded', String(open));
-  }
-  if (menuButton && nav) {
-    menuButton.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuButton.focus(); }
-    });
-  }
-
-  // Gentle entrance of sections as they are reached
+  // Gentle entrance of sections as they are reached. Content is only hidden once this code is running.
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     var watcher = new IntersectionObserver(function (entries) {
@@ -36,9 +10,10 @@
         if (entry.isIntersecting) { entry.target.classList.add('in'); watcher.unobserve(entry.target); }
       });
     }, { threshold: 0.15 });
-    items.forEach(function (el) { watcher.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add('in'); });
+    items.forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight * 0.8) el.classList.add('in'); else watcher.observe(el);
+    });
+    root.classList.add('reveals');
   }
 
   // Résumé printing
@@ -49,6 +24,7 @@
   var form = document.querySelector('form.contact');
   if (!form) return;
   var status = form.querySelector('.status');
+  form.querySelectorAll('button').forEach(function (b) { b.disabled = false; });
 
   function compose() {
     var data = new FormData(form);

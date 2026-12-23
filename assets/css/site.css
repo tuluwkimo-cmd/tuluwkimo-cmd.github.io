@@ -62,6 +62,7 @@ a:hover { color: var(--green); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.75rem 0 1.25rem; }
 .button { display: inline-flex; align-items: center; min-height: 46px; padding: .55rem 1.25rem; border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper); font: 500 .95rem var(--sans); text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
 .button:hover { background: var(--green); border-color: var(--green); color: var(--on-ink); }
+.button:disabled { opacity: .55; cursor: default; }
 .button.ghost { background: transparent; color: var(--ink); border-color: var(--rule); }
 .button.ghost:hover { border-color: var(--green); color: var(--green); background: transparent; }
 .profiles { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; font: .85rem var(--mono); }
@@ -208,10 +209,10 @@ a:hover { color: var(--green); }
 
 /* Motion, only for those who want it */
 @media (prefers-reduced-motion: no-preference) {
-  .js .reveal:not(.ridge) { opacity: 0; transform: translateY(10px); transition: opacity .6s ease, transform .6s ease; }
-  .js .reveal:not(.ridge).in { opacity: 1; transform: none; }
-  .js .ridge .draw { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2.6s ease .2s; }
-  .js .ridge.in .draw { stroke-dashoffset: 0; }
+  .reveals .reveal:not(.ridge) { opacity: 0; transform: translateY(10px); transition: opacity .6s ease, transform .6s ease; }
+  .reveals .reveal:not(.ridge).in { opacity: 1; transform: none; }
+  .reveals .ridge .draw { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2.6s ease .2s; }
+  .reveals .ridge.in .draw { stroke-dashoffset: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 
