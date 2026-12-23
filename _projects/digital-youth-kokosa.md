@@ -15,9 +15,8 @@ facts:
 summary: A computer lab, internet access and mentors for children with little access to technology.
 group: community
 featured: true
-cover: art/lab.svg
-cover_note: Illustration
-cover_alt: Illustration of children in a computer lab
+cover: photo/lab.webp
+cover_alt: A classroom filled with computers
 tags:
 - Digital inclusion
 - Computer literacy
@@ -27,6 +26,7 @@ how:
 - Trained more than 150 elementary students in computer literacy.
 - Secured a municipal computer laboratory and internet access.
 - Mobilised six university mentors.
+photo: lab
 ---
 ## Why it matters
 

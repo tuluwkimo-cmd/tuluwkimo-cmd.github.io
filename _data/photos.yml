@@ -1,0 +1,12 @@
+# Free-licence photos from Unsplash (unsplash.com/license). Replace a file in assets/img/photo/ with your own
+# picture under the same name, then delete its "author" line here to remove the credit.
+bridge: { author: Phakphoom Srinorajan, link: "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-table-TH5ZB2N2z7w" }
+notes: { author: Rishi, link: "https://unsplash.com/photos/a-pencil-sitting-on-top-of-a-piece-of-paper-rYwsJLyhvC4" }
+desk: { author: Yen Vu, link: "https://unsplash.com/photos/desk-with-laptop-books-and-lit-candle-OEt8lStU-wA" }
+coffee: { author: Serge Nguramo, link: "https://unsplash.com/photos/green-coffee-beans-ripening-on-a-lush-branch-n-S_ZQdQOCg" }
+chalk: { author: Vitaly Gariev, link: "https://unsplash.com/photos/hand-writing-mathematical-formulas-on-a-blackboard-with-chalk-0uKaXrG9zaQ" }
+lab: { author: RUT MIIT, link: "https://unsplash.com/photos/a-room-filled-with-lots-of-computer-monitors-Y6hwl3U1oiU" }
+phone: { author: freestocks, link: "https://unsplash.com/photos/selective-focus-photography-of-person-using-smartphone-mw6Onwg4frY" }
+network: { author: Alina Grubnyak, link: "https://unsplash.com/photos/low-angle-photography-of-metal-structure-ZiQkhI7417A" }
+code: { author: Mohammad Rahmani, link: "https://unsplash.com/photos/a-computer-screen-with-a-program-running-on-it-3Sx3hSQcQIA" }
+laptop: { author: Caspar Camille Rubin, link: "https://unsplash.com/photos/macbook-pro-with-images-of-computer-language-codes-fPkvU7RDmCo" }

@@ -13,7 +13,7 @@
         <li>
           <p class="cause">{{ b.cause }}</p>
           <span class="wire" aria-hidden="true"><i></i></span>
-          <a class="result" href="{{ b.url | relative_url }}"><img src="{{ '/assets/img/' | append: b.image | relative_url }}?v={{ site.time | date: '%s' }}" alt="" width="96" height="64" loading="lazy"><span>{{ b.result }}</span></a>
+          <a class="result" href="{{ b.url | relative_url }}" data-cause="{{ b.cause }}"><img src="{{ '/assets/img/' | append: b.image | relative_url }}" alt="" width="96" height="64" loading="lazy"><span>{{ b.result }}</span></a>
         </li>
         {% endfor %}
       </ol>

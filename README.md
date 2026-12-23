@@ -9,7 +9,9 @@ Edit or add a file here on GitHub and commit. The site rebuilds by itself, usual
 | To change | Edit |
 |---|---|
 | Add a project | New file in `_projects/` (copy one and change it). `order` sets its place; `group` its filter (ai, software, community, research); `cover` its picture; `why` and `how` its summary; `featured: true` puts it on the home page. |
-| Story scenes at the top of the home page | `_data/scenes.yml` |
+| First-screen picture tiles | `_data/glance.yml` |
+| Story scenes on the home page | `_data/scenes.yml` |
+| Photos and their credits | `_data/photos.yml`, `assets/img/photo/` |
 | Hill-to-technology path | `_data/signal_path.yml` |
 | Experience tabs | `_data/experience.yml` |
 | Achievements | `_data/recognition.yml` (`mark` is the big word or number) |

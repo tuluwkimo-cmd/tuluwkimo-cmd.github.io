@@ -14,9 +14,8 @@ facts:
   value: Three-level plan
 summary: How do Telegram alerts change the way students study? A survey, a model and a plan.
 group: research
-cover: art/network.svg
-cover_note: Illustration
-cover_alt: Illustration of a message spreading through a network
+cover: photo/network.webp
+cover_alt: A web of connected lines
 demo: logistic
 tags:
 - Mathematical modelling
@@ -27,6 +26,7 @@ how:
 - Surveyed 50 students.
 - Modelled the spread with logistic growth, fitted by least squares.
 - Designed a three-level notification plan for study periods.
+photo: network
 ---
 ## The question
 
@@ -70,7 +70,7 @@ Least squares chooses the parameters that make the gap between the observations 
 <text x="8" y="28">P(t)</text>
 <text x="530" y="244">time t</text>
 </svg>
-<figcaption>The shape of a logistic curve. An illustration of the model, not survey data.</figcaption>
+<figcaption>The shape of a logistic curve, not survey data.</figcaption>
 </figure>
 
 ## Limits

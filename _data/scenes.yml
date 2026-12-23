@@ -1,45 +1,42 @@
-# The full-screen story at the top of the home page. Edit, reorder or add scenes.
-# kind: hero (name and headline), signal (your hill with signal rings), art (an illustration), portrait
-- kind: hero
-  image: hill-1920.webp
-  alt: The hill I come from
+# The full-screen story on the home page. Edit, reorder or add scenes.
+# kind: signal (your hill with signal rings), photo (name from photos.yml), screens (app screenshots), portrait
 - kind: signal
   image: hill-1920.webp
-  alt: A closer view of the ridge
+  alt: A closer view of the hill I come from
   title: I climbed a hill for a phone signal
   text: To search for an explanation of the mathematics I was stuck on.
-- kind: art
-  image: art/river.svg
-  alt: Illustration of a notebook and a phone on a riverbank at sunset
+- kind: photo
+  photo: notes
+  alt: Handwritten mathematics on squared paper with a pencil
   title: Then worked it through by the river
-  text: Koriftu, a rural village where access to education and the internet was limited.
-- kind: art
-  image: art/bridge.svg
-  alt: Illustration of a signal on a hill flowing into code, AI models, apps, farming and teaching
+  text: In Koriftu, where access to education and the internet was limited.
+- kind: photo
+  photo: bridge
+  alt: A laptop facing green, cloudy mountains
   title: From one signal to building my own
   text: The search for a connection became a habit of building technology.
-- kind: art
-  image: art/desk.svg
-  alt: Illustration of a study desk at night with a lamp, notebook and laptop
+- kind: photo
+  photo: desk
+  alt: A study desk at night with a laptop and books
   title: "2021: Ifa Boru boarding school"
   text: A new academic journey, leadership, and helping other students.
-- kind: art
-  image: art/code.svg
-  alt: Illustration of training code and a neural network reading a coffee leaf
+- kind: photo
+  photo: coffee
+  alt: Coffee branches with green leaves and beans
   title: Teaching a model to read a leaf
   text: PyTorch and MobileNetV2, trained on more than 400 annotated coffee leaf images.
 - kind: screens
   title: Apps that work without the internet
   text: Exam practice for students, and leaf diagnosis for farmers.
   shots: [exam-question.webp, leaf-result.webp, exam-home.webp, leaf-not-sure.webp, exam-result.webp]
-- kind: art
-  image: art/class.svg
-  alt: Illustration of a lesson at a chalkboard
+- kind: photo
+  photo: chalk
+  alt: A hand writing mathematics on a chalkboard
   title: Warkim STEAM Squad
   text: More than 90 rural students taught, with two sessions every week.
-- kind: art
-  image: art/lab.svg
-  alt: Illustration of children learning in a computer lab
+- kind: photo
+  photo: lab
+  alt: A classroom filled with computers
   title: Digital Youth@Kokosa
   text: More than 150 children trained, and a computer lab with internet access secured.
 - kind: portrait

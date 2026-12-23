@@ -15,9 +15,8 @@ facts:
 summary: Free mathematics, science and coding support, two sessions every week.
 group: community
 featured: true
-cover: art/class.svg
-cover_note: Illustration
-cover_alt: Illustration of a lesson at a chalkboard
+cover: photo/chalk.webp
+cover_alt: A hand writing mathematics on a chalkboard
 tags:
 - Teaching
 - Mathematics
@@ -28,6 +27,7 @@ how:
 - Two learning sessions every week, with customised mock examinations.
 - More than 90 students taught.
 - 42 students secured selective boarding-school placements.
+photo: chalk
 ---
 ## Mission
 

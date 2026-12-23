@@ -10,9 +10,8 @@ facts:
   value: Ifa Boru
 summary: Schedules, announcements and meetings for my boarding school, sent through Telegram.
 group: software
-cover: art/bot.svg
-cover_note: Illustration
-cover_alt: Illustration of a school sending notices
+cover: photo/phone.webp
+cover_alt: Hands using a smartphone
 tags:
 - Telegram bot
 - Automation
@@ -20,6 +19,7 @@ why: A boarding school runs on shared information, and people miss things when i
 how:
 - A Telegram bot for the Ifa Boru school community.
 - Distributes schedules, announcements and meeting information.
+photo: phone
 ---
 ## The practical problem
 

@@ -4,12 +4,12 @@ order: 7
 category: Prototypes and experiments
 summary: Smaller builds, including WARKIM EXAM PREP and Warkim4Future.
 group: software
-cover: art/bench.svg
-cover_note: Illustration
-cover_alt: Illustration of a workbench of experiments
+cover: photo/laptop.webp
+cover_alt: Code on a laptop screen
 tags:
 - Prototypes
 why: Smaller builds and ideas, including WARKIM EXAM PREP and Warkim4Future.
+photo: laptop
 ---
 ## Published
 

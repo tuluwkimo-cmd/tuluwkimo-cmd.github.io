@@ -10,16 +10,16 @@
 - cause: Explanations that were hard to reach
   result: Free lessons for rural students
   url: /projects/warkim-steam-squad/
-  image: art/class.svg
+  image: photo/chalk.webp
 - cause: Children with little access to computers
   result: A computer lab and mentors in Kokosa
   url: /projects/digital-youth-kokosa/
-  image: art/lab.svg
+  image: photo/lab.webp
 - cause: School news that travels unevenly
   result: A Telegram bot for notices
   url: /projects/dodola-bot/
-  image: art/bot.svg
+  image: photo/phone.webp
 - cause: Questions about how students study
   result: A model of how messages spread
   url: /projects/information-spread/
-  image: art/network.svg
+  image: photo/network.webp

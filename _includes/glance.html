@@ -1,0 +1,30 @@
+<section class="glance" aria-labelledby="glance-name">
+  <img class="glance-bg" src="{{ '/assets/img/hill-1920.webp' | relative_url }}" srcset="{{ '/assets/img/hill-960.webp' | relative_url }} 960w, {{ '/assets/img/hill-1920.webp' | relative_url }} 1920w" sizes="(max-width: 700px) 220vw, 100vw" alt="" width="1920" height="1080">
+  <div class="wrap glance-inner">
+    <div class="me">
+      <img class="me-photo" src="{{ '/assets/img/portrait.webp' | relative_url }}" alt="Portrait of Tulu Wario Kimo" width="392" height="496">
+      <div>
+        <h1 id="glance-name">Tulu Wario Kimo</h1>
+        <p class="role">AI and app builder · Teaches rural students · From Koriftu, Ethiopia</p>
+        <p class="line">Building technology that brings knowledge closer.</p>
+        <p class="actions">
+          <a class="button accent" href="#projects">See my projects</a>
+          <a class="button glass" href="{{ '/story/' | relative_url }}">My story</a>
+          <a class="button glass" href="{{ '/contact/' | relative_url }}">Contact</a>
+        </p>
+      </div>
+    </div>
+    <ul class="do">
+      {% for d in site.data.glance %}
+      <li>
+        <a href="{{ d.url | relative_url }}">
+          {% if d.photo %}<img src="{{ '/assets/img/photo/' | append: d.photo | append: '.webp' | relative_url }}" alt="" width="1600" height="900">
+          {% else %}<img src="{{ '/assets/img/' | append: d.image | relative_url }}" alt="" width="540" height="960">{% endif %}
+          <span class="do-label"><strong>{{ d.title }}</strong><span>{{ d.text }}</span></span>
+        </a>
+        {% if d.photo %}{% include credit.html photo=d.photo %}{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+# The four picture tiles on the first screen. "photo" names a file in assets/img/photo/.
+- title: Builds AI
+  text: Reads coffee leaf diseases
+  image: leaf-not-sure.webp
+  url: /projects/crop-disease-diagnostics/
+- title: Makes offline apps
+  text: Exam practice without internet
+  image: exam-home.webp
+  url: /projects/offline-exam-app/
+- title: Teaches
+  text: 90+ rural students
+  photo: chalk
+  url: /projects/warkim-steam-squad/
+- title: Brings computers
+  text: 150+ children in Kokosa
+  photo: lab
+  url: /projects/digital-youth-kokosa/

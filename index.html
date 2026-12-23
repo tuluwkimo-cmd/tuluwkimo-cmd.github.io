@@ -2,24 +2,27 @@
 layout: default
 title: Home
 ---
-{% include film.html %}
-{% include signal-path.html %}
+{% include glance.html %}
 
 <section class="wrap block" id="about" aria-labelledby="about-title">
-  <div class="sec-head"><span>01</span><h2 id="about-title">About me</h2></div>
+  <div class="sec-head"><span>01</span><h2 id="about-title">Who I am</h2></div>
   <div class="about">
     <div>
-      <p class="statement">I'm a computer science enthusiast and technology builder from Oromia, Ethiopia.</p>
-      <p>My interests lie at the intersection of artificial intelligence, mathematics, education and practical problem-solving. I build tools, explore ideas and share what I learn to make knowledge more accessible.</p>
-      <p>I grew up in Koriftu, where access to education and reliable internet was limited. Much of what I build answers that.</p>
+      <p class="statement">I'm Tulu Wario Kimo, from Koriftu, a rural village in Oromia, Ethiopia. I build AI tools and offline apps, teach rural students, and want to study computer science and become an AI researcher.</p>
       <ul class="chips">{% for g in site.data.skills %}{% for s in g.items %}<li>{{ s }}</li>{% endfor %}{% endfor %}</ul>
       <p><a class="more" href="{{ '/learning/' | relative_url }}">What I study on my own &rarr;</a></p>
     </div>
-    <figure class="portrait">
-      <img src="{{ '/assets/img/portrait.webp' | relative_url }}" alt="Portrait of Tulu Wario Kimo" width="392" height="496" loading="lazy">
-    </figure>
+    <dl class="quick">
+      <div><dt>From</dt><dd>Koriftu, Oromia, Ethiopia</dd></div>
+      <div><dt>I build</dt><dd>AI for coffee leaf disease, offline exam apps, a school Telegram bot</dd></div>
+      <div><dt>I teach</dt><dd>Mathematics, science and coding to rural students</dd></div>
+      <div><dt>Next</dt><dd>Computer science and AI research</dd></div>
+    </dl>
   </div>
 </section>
+
+{% include film.html %}
+{% include signal-path.html %}
 
 <section class="wrap block" id="experience" aria-labelledby="exp-title">
   <div class="sec-head"><span>02</span><h2 id="exp-title">Where I have worked and led</h2></div>
