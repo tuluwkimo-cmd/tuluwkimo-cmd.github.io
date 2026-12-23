@@ -2,27 +2,44 @@
 title: Offline Ethiopian Educational App
 order: 2
 category: Software engineering · Educational technology
-emblem: phone
-resume: "Offline Android app (Python, Kivy) with more than 23,000 previous examination questions and more than 500 monthly users."
+resume: Offline Android app (Python, Kivy) with more than 23,000 previous examination questions and more than 500 monthly users.
 facts:
-  - { label: Previous exam questions, value: "23,000+" }
-  - { label: Monthly users, value: "500+" }
-  - { label: Built with, value: Python and Kivy }
-  - { label: Connection, value: Works offline }
+- label: Previous exam questions
+  value: 23,000+
+- label: Monthly users
+  value: 500+
+- label: Built with
+  value: Python and Kivy
+- label: Connection
+  value: Works offline
 gallery_title: The newer app, WARKIM EXAM PREP
 gallery_note: These screens are from WARKIM EXAM PREP, described above, not from the Python app.
 gallery:
-  - { src: exam-home.webp, alt: Home and daily progress }
-  - { src: exam-question.webp, alt: The question screen }
-  - { src: exam-result.webp, alt: Results and review }
-  - { src: exam-progress.webp, alt: Progress over time }
-feature: true
-tone: 'navy'
-figure: '23,000+'
-figure_label: 'past exam questions, usable offline'
-summary: 'Exam practice on an Android phone, for students who cannot count on the internet.'
-shots: [exam-question.webp, exam-home.webp, exam-result.webp]
-shots_note: 'Pictured: WARKIM EXAM PREP, my newer exam app'
+- src: exam-home.webp
+  alt: Home and daily progress
+- src: exam-question.webp
+  alt: The question screen
+- src: exam-result.webp
+  alt: Results and review
+- src: exam-progress.webp
+  alt: Progress over time
+summary: Exam practice on an Android phone, for students who cannot count on the internet.
+group: software
+featured: true
+cover: cover-exam.webp
+cover_note: 'Pictured: WARKIM EXAM PREP, my newer exam app'
+demo: app
+cover_alt: Three screens of WARKIM EXAM PREP
+tags:
+- Python
+- Kivy
+- Android
+- Offline-first
+why: Past examination questions are easiest to find online, and many students cannot rely on being online.
+how:
+- An Android app built with Python and Kivy.
+- More than 23,000 previous examination questions, usable without a connection.
+- Improved from student feedback, with more than 500 monthly users.
 ---
 ## The problem
 

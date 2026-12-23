@@ -1,74 +1,53 @@
 ---
 layout: default
 title: Home
-hero_header: true
 ---
-<section class="hero" aria-labelledby="hero-title">
-  <img class="hero-photo" src="{{ '/assets/img/hill-1920.webp' | relative_url }}"
-    srcset="{{ '/assets/img/hill-960.webp' | relative_url }} 960w, {{ '/assets/img/hill-1280.webp' | relative_url }} 1280w, {{ '/assets/img/hill-1920.webp' | relative_url }} 1920w"
-    sizes="(max-width: 700px) 220vw, 100vw"
-    alt="The hill I come from: a green ridge with terraced fields, houses and trees under low cloud" width="1920" height="1080">
-  <div class="wrap hero-content">
-    <h1 id="hero-title"><span class="kicker">Tulu Wario Kimo &middot; {{ site.data.profile.location }}</span> Building technology that brings knowledge closer.</h1>
-    <p class="actions">
-      <a class="button accent" href="#work">See my work</a>
-      <a class="button glass" href="{{ '/story/' | relative_url }}">My story</a>
-      <a class="button glass" href="{{ '/resume/' | relative_url }}">Résumé</a>
-    </p>
-    <p class="hero-caption">The hill I come from</p>
+{% include film.html %}
+
+<section class="wrap block" id="about" aria-labelledby="about-title">
+  <div class="sec-head"><span>01</span><h2 id="about-title">About me</h2></div>
+  <div class="about">
+    <div>
+      <p class="statement">I'm a computer science enthusiast and technology builder from Oromia, Ethiopia.</p>
+      <p>My interests lie at the intersection of artificial intelligence, mathematics, education and practical problem-solving. I build tools, explore ideas and share what I learn to make knowledge more accessible.</p>
+      <p>I grew up in Koriftu, where access to education and reliable internet was limited. Much of what I build answers that.</p>
+      <ul class="chips">{% for g in site.data.skills %}{% for s in g.items %}<li>{{ s }}</li>{% endfor %}{% endfor %}</ul>
+      <p><a class="more" href="{{ '/learning/' | relative_url }}">What I study on my own &rarr;</a></p>
+    </div>
+    <figure class="portrait">
+      <img src="{{ '/assets/img/portrait.webp' | relative_url }}" alt="Portrait of Tulu Wario Kimo" width="392" height="496" loading="lazy">
+    </figure>
   </div>
 </section>
 
-<section class="wrap intro">
-  <img class="avatar" src="{{ '/assets/img/portrait.webp' | relative_url }}" alt="Portrait of Tulu Wario Kimo" width="392" height="496">
-  <div>
-    <p class="statement">I'm Tulu, a computer science enthusiast and technology builder. I work where artificial intelligence, mathematics and education meet practical problems, and I share what I learn.</p>
-    <p class="profiles">
-      <a href="https://github.com/{{ site.data.profile.github }}">GitHub</a>
-      <a href="https://t.me/{{ site.data.profile.telegram }}">Telegram</a>
-      <a href="{{ '/contact/' | relative_url }}">Contact</a>
-    </p>
-  </div>
+<section class="wrap block" id="experience" aria-labelledby="exp-title">
+  <div class="sec-head"><span>02</span><h2 id="exp-title">Where I have worked and led</h2></div>
+  {% include experience.html %}
 </section>
 
-<section class="band walk" aria-labelledby="walk-title">
-  <div class="wrap">
-    <p class="kicker">Where it started</p>
-    <h2 id="walk-title">To understand one math problem, I had to climb a hill.</h2>
-    <svg class="ridge" viewBox="0 0 1080 170" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-      <path class="land" d="M0 140 C130 138 240 118 330 92 C420 66 462 34 540 32 C620 30 660 64 740 92 C820 120 900 142 1080 144"/>
-      <path class="path draw" pathLength="1" d="M180 130 C290 114 380 88 440 62 C480 44 505 30 540 24 C590 34 640 64 720 98 C800 130 860 150 900 156"/>
-      <path class="signal" d="M520 16 a28 28 0 0 1 40 0 M508 5 a46 46 0 0 1 64 0"/>
-      <path class="river" d="M850 164 q18 -8 36 0 t36 0 t36 0 t36 0 t36 0"/>
-      <circle cx="180" cy="130" r="6"/><circle cx="540" cy="24" r="6"/><circle cx="900" cy="156" r="6"/>
-    </svg>
-    <ol class="steps">
-      <li><span>01</span><h3>Climb</h3><p>Up the hill behind my village to find a phone signal.</p></li>
-      <li><span>02</span><h3>Search</h3><p>For an explanation of the mathematics I was stuck on.</p></li>
-      <li><span>03</span><h3>Work</h3><p>Back down at the riverbank, through the problems.</p></li>
-    </ol>
-    <p><a class="button glass" href="{{ '/story/' | relative_url }}">Read the whole story</a></p>
-  </div>
+<section class="wrap block" id="projects" aria-labelledby="projects-title">
+  <div class="sec-head"><span>03</span><h2 id="projects-title">Projects</h2></div>
+  {% include projects.html %}
+  <p class="center"><a class="button ghost" href="{{ '/projects/' | relative_url }}">All projects</a></p>
 </section>
 
-<section class="wrap block" id="work" aria-labelledby="work-title">
-  <p class="kicker">Projects</p>
-  <h2 id="work-title">What I have built</h2>
-  {% include project-list.html %}
+<section class="wrap block" id="awards" aria-labelledby="awards-title">
+  <div class="sec-head"><span>04</span><h2 id="awards-title">Recognition</h2></div>
+  <ul class="awards">
+    {% for g in site.data.recognition %}{% unless g.group == "Examinations and study" %}{% for i in g.items %}
+    <li><span class="mark">{{ i.mark }}</span><h3>{{ i.title }}</h3><p>{{ i.detail }}{% if i.year != "" %} · {{ i.year }}{% endif %}</p></li>
+    {% endfor %}{% endunless %}{% endfor %}
+  </ul>
 </section>
 
 <section class="block thinking" aria-labelledby="thinking-title">
   <div class="wrap">
-    <p class="kicker">Unfinished</p>
-    <h2 id="thinking-title">What I'm thinking about</h2>
+    <div class="sec-head"><span>05</span><h2 id="thinking-title">What I'm thinking about</h2></div>
     {% include thinking.html %}
   </div>
 </section>
 
-<section class="wrap block beyond-strip" aria-labelledby="beyond-title">
-  <p class="kicker">Beyond the code</p>
-  <h2 id="beyond-title">Not only a programmer</h2>
-  <ul>
-    {% for b in site.data.beyond %}<li><a href="{{ '/story/#beyond' | relative_url }}">{{ b.title }}</a></li>{% endfor %}
-  </ul>
+<section class="wrap block" aria-labelledby="journey-title">
+  <div class="sec-head"><span>06</span><h2 id="journey-title">The journey so far</h2></div>
+  {% include journey.html %}
 </section>

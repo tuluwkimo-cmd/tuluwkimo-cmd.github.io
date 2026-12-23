@@ -1,10 +1,11 @@
-<header class="site-head{% if page.hero_header or page.layout == "page" %} over{% endif %}">
+<header class="site-head">
   <div class="wrap head-row">
     <a class="brand" href="{{ '/' | relative_url }}">
-      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M2 26 L11 18 L16 11 L21 17 L30 26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="5" r="2.6" class="dot"/></svg>
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M2 26 L11 18 L16 11 L21 17 L30 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="5" r="2.8" fill="currentColor"/></svg>
       <span>Tulu Wario Kimo</span>
     </a>
     <div class="head-tools">
+      <a class="resume-btn" href="{{ '/resume/' | relative_url }}">Résumé</a>
       <button type="button" class="tool theme-btn" aria-label="Switch between light and dark">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5 a8.5 8.5 0 0 1 0 17 Z" fill="currentColor"/></svg>
       </button>
@@ -12,10 +13,9 @@
     </div>
     <nav id="nav" aria-label="Main">
       <ul>
-        {% for item in site.data.nav %}
-        <li><a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
-        {% endfor %}
+        {% for item in site.data.nav %}<li><a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>{% endfor %}
       </ul>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>

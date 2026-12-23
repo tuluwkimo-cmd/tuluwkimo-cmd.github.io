@@ -16,6 +16,11 @@ focus: mid
   </div>
 </section>
 
+<figure class="wrap story-art">
+  <img src="{{ '/assets/img/art/river.svg' | relative_url }}" alt="Illustration of a notebook and a phone on a riverbank" width="1600" height="900" loading="lazy">
+  <figcaption>Illustration</figcaption>
+</figure>
+
 <section class="wrap split chapter">
   <h2>Dodola</h2>
   <div class="prose">
@@ -23,6 +28,11 @@ focus: mid
     <p>I graduated in June 2025 with an average of 95.39 out of 100, ranked 3rd of 125.</p>
   </div>
 </section>
+
+<figure class="wrap story-art">
+  <img src="{{ '/assets/img/art/desk.svg' | relative_url }}" alt="Illustration of a study desk at night" width="1600" height="900" loading="lazy">
+  <figcaption>Illustration</figcaption>
+</figure>
 
 <section class="wrap split chapter">
   <h2>The year between</h2>
@@ -40,18 +50,9 @@ focus: mid
 </section>
 </div>
 
-<section class="band" aria-labelledby="timeline-title">
-  <div class="wrap">
-    <h2 id="timeline-title">Timeline</h2>
-    <ol class="timeline">
-      {% for e in site.data.timeline %}
-      <li{% if e.ahead %} class="ahead"{% endif %}>
-        <p class="when">{{ e.when }}</p>
-        <div><h3>{{ e.title }}</h3><p>{{ e.text }}</p></div>
-      </li>
-      {% endfor %}
-    </ol>
-  </div>
+<section class="wrap block" aria-labelledby="timeline-title">
+  <h2 id="timeline-title">Timeline</h2>
+  {% include journey.html %}
 </section>
 
 <section class="wrap block" id="beyond" aria-labelledby="beyond-title">

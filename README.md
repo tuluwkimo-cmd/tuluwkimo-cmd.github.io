@@ -8,7 +8,9 @@ Edit or add a file here on GitHub and commit. The site rebuilds by itself, usual
 
 | To change | Edit |
 |---|---|
-| Add a project | New file in `_projects/` (copy one and change it). `order` sets its place; `tone` its colour (navy, forest, teal, moss, indigo, clay, slate); `figure` and `figure_label` its big number. |
+| Add a project | New file in `_projects/` (copy one and change it). `order` sets its place; `group` its filter (ai, software, community, research); `cover` its picture; `why` and `how` its summary; `featured: true` puts it on the home page. |
+| Story scenes at the top of the home page | `_data/scenes.yml` |
+| Experience tabs | `_data/experience.yml` |
 | Achievements | `_data/recognition.yml` (`mark` is the big word or number) |
 | Publications and research updates | `_data/research.yml` |
 | Home page questions | `_data/thinking.yml` |

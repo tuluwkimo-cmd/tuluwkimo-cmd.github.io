@@ -2,13 +2,24 @@
 title: Dodola Bot
 order: 3
 category: Automation · Software development
-emblem: bot
-resume: "Telegram bot distributing schedules, announcements and meeting information at Ifa Boru Special Boarding Secondary School."
+resume: Telegram bot distributing schedules, announcements and meeting information at Ifa Boru Special Boarding Secondary School.
 facts:
-  - { label: Platform, value: Telegram }
-  - { label: Community, value: Ifa Boru }
-tone: 'teal'
-summary: 'Schedules, announcements and meetings for my boarding school, sent through Telegram.'
+- label: Platform
+  value: Telegram
+- label: Community
+  value: Ifa Boru
+summary: Schedules, announcements and meetings for my boarding school, sent through Telegram.
+group: software
+cover: art/bot.svg
+cover_note: Illustration
+cover_alt: Illustration of a school sending notices
+tags:
+- Telegram bot
+- Automation
+why: A boarding school runs on shared information, and people miss things when it travels unevenly.
+how:
+- A Telegram bot for the Ifa Boru school community.
+- Distributes schedules, announcements and meeting information.
 ---
 ## The practical problem
 

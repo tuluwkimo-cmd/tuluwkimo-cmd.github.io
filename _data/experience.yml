@@ -1,0 +1,40 @@
+# Shown as tabs on the home and leadership pages.
+- tab: AAU NLP Lab
+  role: Research intern
+  place: Computer Science NLP Lab, Addis Ababa University
+  period: Four weeks
+  points:
+    - Worked with PhD researchers and faculty on Python scripts.
+    - Parsed and aligned Amharic–English bilingual datasets for NLP models.
+- tab: Warkim STEAM Squad
+  role: Founder
+  place: A free educational initiative for rural students
+  period: Two sessions every week
+  url: /projects/warkim-steam-squad/
+  points:
+    - Mathematics, science and coding support for more than 90 students.
+    - Developed customised mock examinations.
+    - 42 students secured selective boarding-school placements.
+- tab: Digital Youth@Kokosa
+  role: Co-founder
+  place: A rural technology initiative
+  period: Community
+  url: /projects/digital-youth-kokosa/
+  points:
+    - Trained more than 150 elementary students in computer literacy.
+    - Secured a municipal computer laboratory and internet access.
+    - Mobilised six university mentors.
+- tab: Ifa Boru
+  role: President, IT Department and Coding Club
+  place: Ifa Boru Special Boarding Secondary School
+  period: 2021 – 2025
+  url: /projects/dodola-bot/
+  points:
+    - Led the school's IT department and coding club.
+    - Dodola Bot, a Telegram bot, shares schedules, announcements and meeting information.
+- tab: Informatics team
+  role: Captain
+  place: Ethiopia's National Informatics Olympiad Team
+  period: "2026"
+  points:
+    - Bronze Medal at the Pan-African Informatics Olympiad with the Ethiopian National Team.

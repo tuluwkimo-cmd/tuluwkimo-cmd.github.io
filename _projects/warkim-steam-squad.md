@@ -2,17 +2,32 @@
 title: Warkim STEAM Squad
 order: 4
 category: Education · Community technology
-emblem: squad
-resume: "Founded a free STEAM initiative for rural students: more than 90 taught, two weekly sessions, 42 selective boarding-school placements."
+resume: 'Founded a free STEAM initiative for rural students: more than 90 taught, two weekly sessions, 42 selective boarding-school placements.'
 facts:
-  - { label: Students taught, value: "90+" }
-  - { label: Sessions each week, value: "2" }
-  - { label: Selective school placements, value: "42" }
-  - { label: Cost to students, value: Free }
-tone: 'clay'
-figure: '90+'
-figure_label: 'rural students taught'
-summary: 'Free mathematics, science and coding support, two sessions every week.'
+- label: Students taught
+  value: 90+
+- label: Sessions each week
+  value: '2'
+- label: Selective school placements
+  value: '42'
+- label: Cost to students
+  value: Free
+summary: Free mathematics, science and coding support, two sessions every week.
+group: community
+featured: true
+cover: art/class.svg
+cover_note: Illustration
+cover_alt: Illustration of a lesson at a chalkboard
+tags:
+- Teaching
+- Mathematics
+- Science
+- Coding
+why: A rural student's chances should depend less on what happens to be nearby, so I founded a free programme of study support.
+how:
+- Two learning sessions every week, with customised mock examinations.
+- More than 90 students taught.
+- 42 students secured selective boarding-school placements.
 ---
 ## Mission
 

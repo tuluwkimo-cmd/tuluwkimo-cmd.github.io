@@ -1,0 +1,11 @@
+<ol class="journey">
+  {% for e in site.data.timeline %}
+  <li{% if e.ahead %} class="ahead"{% endif %}>
+    <div class="stop">
+      <p class="when">{{ e.when }}</p>
+      <h3>{{ e.title }}</h3>
+      <p>{{ e.text }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ol>

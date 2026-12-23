@@ -2,9 +2,14 @@
 title: Independent Android and Educational Experiments
 order: 7
 category: Prototypes and experiments
-emblem: flask
-tone: 'slate'
-summary: 'Smaller builds, including WARKIM EXAM PREP and Warkim4Future.'
+summary: Smaller builds, including WARKIM EXAM PREP and Warkim4Future.
+group: software
+cover: art/bench.svg
+cover_note: Illustration
+cover_alt: Illustration of a workbench of experiments
+tags:
+- Prototypes
+why: Smaller builds and ideas, including WARKIM EXAM PREP and Warkim4Future.
 ---
 ## Published
 

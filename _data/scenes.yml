@@ -1,0 +1,35 @@
+# The full-screen story at the top of the home page. Edit, reorder or add scenes.
+# kind: hero (name and headline), signal (your hill with signal rings), art (an illustration), portrait
+- kind: hero
+  image: hill-1920.webp
+  alt: The hill I come from
+- kind: signal
+  image: hill-1920.webp
+  alt: A closer view of the ridge
+  title: I climbed a hill for a phone signal
+  text: To search for an explanation of the mathematics I was stuck on.
+- kind: art
+  image: art/river.svg
+  alt: Illustration of a notebook and a phone on a riverbank at sunset
+  title: Then worked it through by the river
+  text: Koriftu, a rural village where access to education and the internet was limited.
+- kind: art
+  image: art/desk.svg
+  alt: Illustration of a study desk at night with a lamp, notebook and laptop
+  title: "2021: Ifa Boru boarding school"
+  text: A new academic journey, leadership, and helping other students.
+- kind: art
+  image: art/class.svg
+  alt: Illustration of a lesson at a chalkboard
+  title: Warkim STEAM Squad
+  text: More than 90 rural students taught, with two sessions every week.
+- kind: art
+  image: art/lab.svg
+  alt: Illustration of children learning in a computer lab
+  title: Digital Youth@Kokosa
+  text: More than 150 children trained, and a computer lab with internet access secured.
+- kind: portrait
+  image: portrait.webp
+  alt: Portrait of Tulu Wario Kimo
+  title: "Next: computer science and AI research"
+  text: Knowledge should not depend on where someone is born.

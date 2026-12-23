@@ -1,7 +1,6 @@
 - { title: Story, url: /story/ }
 - { title: Projects, url: /projects/ }
+- { title: Experience, url: /community/ }
 - { title: Research, url: /research/ }
-- { title: Community, url: /community/ }
-- { title: Recognition, url: /recognition/ }
-- { title: Learning, url: /learning/ }
+- { title: Awards, url: /recognition/ }
 - { title: Contact, url: /contact/ }

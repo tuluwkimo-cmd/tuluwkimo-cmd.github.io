@@ -2,32 +2,54 @@
 title: Crop-Disease Leaf Diagnostics
 order: 1
 category: AI · Machine learning · Agriculture
-emblem: leaf
-resume: "Coffee leaf disease classifier (PyTorch, MobileNetV2): 400+ annotated images, 93.5% model accuracy, tested with 15 farmers with 88% field diagnostic precision."
+resume: 'Coffee leaf disease classifier (PyTorch, MobileNetV2): 400+ annotated images, 93.5% model accuracy, tested with 15 farmers with 88% field diagnostic precision.'
 facts:
-  - { label: Images annotated, value: "400+" }
-  - { label: Model accuracy, value: "93.5%" }
-  - { label: Farmers in testing, value: "15" }
-  - { label: Field diagnostic precision, value: "88%" }
+- label: Images annotated
+  value: 400+
+- label: Model accuracy
+  value: 93.5%
+- label: Farmers in testing
+  value: '15'
+- label: Field diagnostic precision
+  value: 88%
 links:
-  - { label: Code for the later Android app, url: "https://github.com/tuluwkimo-cmd/crop-disease-leaf-diagnostics" }
-  - { label: Download that app, url: "https://github.com/tuluwkimo-cmd/crop-disease-leaf-diagnostics/releases/latest" }
+- label: Code for the later Android app
+  url: https://github.com/tuluwkimo-cmd/crop-disease-leaf-diagnostics
+- label: Download that app
+  url: https://github.com/tuluwkimo-cmd/crop-disease-leaf-diagnostics/releases/latest
 gallery_title: Screenshots
 gallery_note: From the later public Android app, not the original classifier.
 gallery:
-  - { src: leaf-home.webp, alt: Home screen }
-  - { src: leaf-scan.webp, alt: Choosing the crop and taking a photo }
-  - { src: leaf-result.webp, alt: A result with its confidence score }
-  - { src: leaf-not-sure.webp, alt: Not confident, so it says to consult an expert }
-  - { src: leaf-refused.webp, alt: Refusing a leaf it does not support }
-  - { src: leaf-library.webp, alt: Disease library }
-feature: true
-tone: 'forest'
-figure: '93.5%'
-figure_label: 'accuracy of the coffee leaf classifier'
-summary: 'A coffee leaf disease classifier that learned to say "ask an agronomist" when it is not sure.'
-shots: [leaf-result.webp, leaf-not-sure.webp, leaf-home.webp]
-shots_note: 'Screens from the later public app'
+- src: leaf-home.webp
+  alt: Home screen
+- src: leaf-scan.webp
+  alt: Choosing the crop and taking a photo
+- src: leaf-result.webp
+  alt: A result with its confidence score
+- src: leaf-not-sure.webp
+  alt: Not confident
+  so it says to consult an expert: null
+- src: leaf-refused.webp
+  alt: Refusing a leaf it does not support
+- src: leaf-library.webp
+  alt: Disease library
+summary: A coffee leaf disease classifier that learned to say "ask an agronomist" when it is not sure.
+group: ai
+featured: true
+cover: cover-leaf.webp
+cover_note: Screens from the later public app
+demo: confidence
+cover_alt: Three screens of the leaf diagnostics app
+tags:
+- PyTorch
+- MobileNetV2
+- Computer vision
+- Responsible AI
+why: A farmer can see that a coffee leaf is unwell. Knowing what it is often needs an expert who is not nearby, so I built a classifier to help with that first question.
+how:
+- 'I annotated more than 400 coffee leaf images and trained MobileNetV2 in PyTorch: 93.5% accuracy.'
+- In testing with 15 farmers, field diagnostic precision was 88%.
+- After an agronomist caught a mistake, I made it advise consulting one when it is not confident enough.
 ---
 ## The problem
 

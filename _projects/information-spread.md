@@ -2,17 +2,31 @@
 title: Academic Information Spread and Network Analysis
 order: 6
 category: Mathematical modelling · Research
-emblem: curve
-resume: "Surveyed 50 students at Ifa Boru, applied logistic-growth modelling with least-squares fitting, and designed a three-level notification plan."
+resume: Surveyed 50 students at Ifa Boru, applied logistic-growth modelling with least-squares fitting, and designed a three-level notification plan.
 facts:
-  - { label: Students surveyed, value: "50" }
-  - { label: Model, value: Logistic growth }
-  - { label: Fitting, value: Least squares }
-  - { label: Outcome, value: Three-level plan }
-tone: 'indigo'
-figure: '50'
-figure_label: 'students surveyed'
-summary: 'How do Telegram alerts change the way students study? A survey, a model and a plan.'
+- label: Students surveyed
+  value: '50'
+- label: Model
+  value: Logistic growth
+- label: Fitting
+  value: Least squares
+- label: Outcome
+  value: Three-level plan
+summary: How do Telegram alerts change the way students study? A survey, a model and a plan.
+group: research
+cover: art/network.svg
+cover_note: Illustration
+cover_alt: Illustration of a message spreading through a network
+demo: logistic
+tags:
+- Mathematical modelling
+- Least squares
+- Survey
+why: I wanted to know how Telegram notifications affect the way students study.
+how:
+- Surveyed 50 students.
+- Modelled the spread with logistic growth, fitted by least squares.
+- Designed a three-level notification plan for study periods.
 ---
 ## The question
 

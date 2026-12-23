@@ -1,0 +1,35 @@
+{% case include.kind %}
+{% when "confidence" %}
+<section class="demo" data-demo="confidence" aria-labelledby="demo-title">
+  <p class="badge">Try the idea</p>
+  <h2 id="demo-title">When should a model answer?</h2>
+  <p>Move the sliders. Below the threshold, the system stops giving a diagnosis and sends the farmer to a person.</p>
+  <label>Model's confidence <output data-out="c">72%</output><input type="range" data-in="c" min="20" max="99" value="72"></label>
+  <label>Threshold for answering <output data-out="t">80%</output><input type="range" data-in="t" min="50" max="95" value="80"></label>
+  <p class="verdict" role="status"></p>
+  <p class="muted small">An illustration of the rule. It is not the model running, and the numbers are yours to choose.</p>
+</section>
+{% when "logistic" %}
+<section class="demo" data-demo="logistic" aria-labelledby="demo-title">
+  <p class="badge">Try the model</p>
+  <h2 id="demo-title">How fast does a notice spread?</h2>
+  <label>Speed of spread, r <output data-out="r">0.9</output><input type="range" data-in="r" min="0.2" max="2" step="0.1" value="0.9"></label>
+  <label>Students who know it at the start <output data-out="p">2</output><input type="range" data-in="p" min="1" max="20" value="2"></label>
+  <svg viewBox="0 0 600 260" role="img" aria-label="Logistic curve of how many of 50 students have received a message over time">
+    <path class="axis" d="M50 20V220H585"/><path class="ceiling" d="M50 40H585"/><path class="line" d=""/>
+    <text x="58" y="33">all 50 students</text><text x="520" y="244">time</text>
+  </svg>
+  <p class="verdict" role="status"></p>
+  <p class="muted small">Explores the equation used in the study. It does not show the survey's data.</p>
+</section>
+{% when "app" %}
+<section class="demo demo-app" data-demo="app" aria-labelledby="demo-title">
+  <div>
+    <p class="badge">Live demonstration</p>
+    <h2 id="demo-title">Use the newer app right here</h2>
+    <p>WARKIM EXAM PREP runs in the browser. Open it, choose a subject and answer a few practice questions. They are practice questions, not official examination papers.</p>
+    <p class="actions"><button type="button" class="button" data-load>Open the app here</button> <a class="button ghost" href="/warkim-exam-prep/">Open full screen</a></p>
+  </div>
+  <div class="device"><img src="{{ '/assets/img/exam-home.webp' | relative_url }}" alt="Home screen of WARKIM EXAM PREP" width="540" height="960" loading="lazy"></div>
+</section>
+{% endcase %}
