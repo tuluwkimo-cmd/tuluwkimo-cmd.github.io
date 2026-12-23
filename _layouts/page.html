@@ -9,7 +9,7 @@ layout: default
       <h1>{{ page.heading | default: page.title }}</h1>
       {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
     </div>
-    <figure><img src="{{ '/assets/img/photo/' | append: page.banner | append: '.webp' | relative_url }}" alt="" width="1600" height="900"><figcaption>{% include credit.html photo=page.banner %}</figcaption></figure>
+    <figure><img src="{{ '/assets/img/photo/' | append: page.banner | append: '.webp' | relative_url }}" alt="" width="1600" height="900"></figure>
   </div>
 </header>
 {% else %}

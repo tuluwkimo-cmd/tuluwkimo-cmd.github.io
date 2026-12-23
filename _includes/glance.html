@@ -22,7 +22,6 @@
           {% else %}<img src="{{ '/assets/img/' | append: d.image | relative_url }}" alt="" width="540" height="960">{% endif %}
           <span class="do-label"><strong>{{ d.title }}</strong><span>{{ d.text }}</span></span>
         </a>
-        {% if d.photo %}{% include credit.html photo=d.photo %}{% endif %}
       </li>
       {% endfor %}
     </ul>

@@ -59,7 +59,6 @@ A farmer can see that a coffee leaf is unwell. Knowing what it is, and what to d
 
 <figure class="story-art">
   <img src="{{ '/assets/img/photo/coffee.webp' | relative_url }}" alt="Coffee branches with leaves and beans" width="1600" height="900" loading="lazy">
-  <figcaption>{% include credit.html photo="coffee" %}</figcaption>
 </figure>
 
 I developed this project independently.
@@ -97,7 +96,7 @@ A later, separate Android app carries the same idea further. It covers coffee an
 | Bean, field (iBean, Uganda) | 128 | 94.5% | 72.7% | 100.0% | 0.0% |
 | Coffee, field (RoCoLe, Ecuador) | 417 | 85.9% | 58.8% | 93.5% | 3.8% |
 
-None of its data was collected in Ethiopia. Data sources: BRACOL, JMuBEN, RoCoLe and PlantDoc (CC BY 4.0) and iBean (MIT). The small leaf picture on this site comes from BRACOL.
+None of its data was collected in Ethiopia. Data sources: BRACOL, JMuBEN, RoCoLe and PlantDoc (CC BY 4.0) and iBean (MIT).
 
 ## Next
 

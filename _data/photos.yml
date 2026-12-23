@@ -1,5 +1,5 @@
-# Free-licence photos from Unsplash (unsplash.com/license). Replace a file in assets/img/photo/ with your own
-# picture under the same name, then delete its "author" line here to remove the credit.
+# Record of the free-licence photos in assets/img/photo/ (unsplash.com/license). Not shown on the site.
+# Replace a file there with your own picture under the same name.
 bridge: { author: Phakphoom Srinorajan, link: "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-table-TH5ZB2N2z7w" }
 notes: { author: Rishi, link: "https://unsplash.com/photos/a-pencil-sitting-on-top-of-a-piece-of-paper-rYwsJLyhvC4" }
 desk: { author: Yen Vu, link: "https://unsplash.com/photos/desk-with-laptop-books-and-lit-candle-OEt8lStU-wA" }

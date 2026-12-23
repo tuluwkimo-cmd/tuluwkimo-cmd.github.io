@@ -14,7 +14,6 @@ layout: default
   <figure class="wrap case-cover">
     <img src="{{ '/assets/img/' | append: page.cover | relative_url }}" alt="{{ page.cover_alt }}" width="1600" height="1000">
     {% if page.cover_note %}<figcaption>{{ page.cover_note }}</figcaption>{% endif %}
-    {% if page.photo %}<figcaption>{% include credit.html photo=page.photo %}</figcaption>{% endif %}
   </figure>
 
   {% if page.facts %}

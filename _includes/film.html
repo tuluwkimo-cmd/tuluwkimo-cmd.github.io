@@ -7,10 +7,8 @@
       <img class="face" src="{{ '/assets/img/' | append: s.image | relative_url }}" alt="{{ s.alt }}" width="392" height="496" loading="lazy">
       {% elsif s.kind == "screens" %}
       <div class="phones">{% for p in s.shots %}<img src="{{ '/assets/img/' | append: p | relative_url }}" alt="" width="540" height="960" loading="lazy">{% endfor %}</div>
-      <span class="shot-tag">Screens from WARKIM EXAM PREP and the leaf app</span>
       {% elsif s.kind == "photo" %}
       <img class="picture zoom" src="{{ '/assets/img/photo/' | append: s.photo | append: '.webp' | relative_url }}" alt="{{ s.alt }}" width="1600" height="900" loading="lazy">
-      {% include credit.html photo=s.photo %}
       {% else %}
       <img class="picture zoom" src="{{ '/assets/img/' | append: s.image | relative_url }}" alt="{{ s.alt }}" width="1920" height="1080" loading="lazy">
       {% endif %}
