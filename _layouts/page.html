@@ -1,9 +1,12 @@
 ---
 layout: default
 ---
-<header class="wrap page-head">
-  <p class="eyebrow">{{ page.eyebrow | default: page.title }}</p>
-  <h1>{{ page.heading | default: page.title }}</h1>
-  {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+<header class="page-head photo-head tone-navy focus-{{ page.focus | default: 'mid' }}{% if page.tall %} tall{% endif %}">
+  <img class="head-photo" src="{{ '/assets/img/hill-1920.webp' | relative_url }}" srcset="{{ '/assets/img/hill-960.webp' | relative_url }} 960w, {{ '/assets/img/hill-1280.webp' | relative_url }} 1280w, {{ '/assets/img/hill-1920.webp' | relative_url }} 1920w" sizes="(max-width: 700px) 180vw, 100vw" alt="" width="1920" height="1080">
+  <div class="wrap">
+    <p class="kicker">{{ page.eyebrow | default: page.title }}</p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+  </div>
 </header>
 {{ content }}

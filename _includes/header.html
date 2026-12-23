@@ -1,4 +1,4 @@
-<header class="site-head">
+<header class="site-head{% if page.hero_header or page.layout == "page" %} over{% endif %}">
   <div class="wrap head-row">
     <a class="brand" href="{{ '/' | relative_url }}">
       <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M2 26 L11 18 L16 11 L21 17 L30 26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="5" r="2.6" class="dot"/></svg>

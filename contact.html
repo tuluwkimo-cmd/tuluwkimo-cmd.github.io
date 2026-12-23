@@ -3,10 +3,11 @@ layout: page
 title: Contact
 permalink: /contact/
 heading: Contact and collaboration
-lede: I'm glad to hear from researchers, educators, developers and students.
+lede: "Research, educational technology, open source or mentorship: I would like to hear from you."
+focus: low
 ---
-<section class="wrap split chapter">
-  <div>
+<section class="wrap block contact-grid">
+  <div class="invite tone-forest">
     <h2>I'd welcome</h2>
     <ul class="plain">
       <li>Research collaborations</li>
@@ -20,7 +21,7 @@ lede: I'm glad to hear from researchers, educators, developers and students.
       <a href="https://github.com/{{ site.data.profile.github }}">GitHub</a>
     </p>
   </div>
-  <div>
+  <div class="form-card">
     <form class="contact" data-telegram="{{ site.data.profile.telegram }}" novalidate>
       <label for="c-name">Your name</label>
       <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80" required>

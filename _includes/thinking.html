@@ -1,6 +1,6 @@
 <ol class="questions">
   {% for t in site.data.thinking %}
-  <li class="reveal">
+  <li>
     <p class="q">{{ t.question }}</p>
     {% if t.url %}<p class="q-link"><a href="{{ t.url | relative_url }}">{{ t.context }} <span aria-hidden="true">&rarr;</span></a></p>{% endif %}
   </li>

@@ -2,18 +2,13 @@
   'use strict';
   var root = document.documentElement;
 
-  // Gentle entrance of sections as they are reached. Content is only hidden once this code is running.
-  var items = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var watcher = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add('in'); watcher.unobserve(entry.target); }
-      });
-    }, { threshold: 0.15 });
-    items.forEach(function (el) {
-      if (el.getBoundingClientRect().top < window.innerHeight * 0.8) el.classList.add('in'); else watcher.observe(el);
-    });
-    root.classList.add('reveals');
+  // The path on the hill draws itself when it scrolls into view
+  var ridge = document.querySelector('.ridge');
+  if (ridge && 'IntersectionObserver' in window) {
+    root.classList.add('drawing');
+    new IntersectionObserver(function (entries, watcher) {
+      if (entries[0].isIntersecting) { ridge.classList.add('in'); watcher.disconnect(); }
+    }, { threshold: 0.4 }).observe(ridge);
   }
 
   // Résumé printing

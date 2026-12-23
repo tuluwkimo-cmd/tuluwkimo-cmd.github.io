@@ -2,31 +2,37 @@
 layout: page
 title: Research interests
 permalink: /research/
-heading: Research and technical interests
-lede: Areas I am exploring. These are interests and experiences, not claims of professional expertise in every one of them.
+heading: What I am exploring
+lede: Artificial intelligence, language, mathematics and software that works offline.
+focus: top
 ---
-<section class="wrap split chapter">
-  <h2>Exploring</h2>
-  <dl class="beyond">
+<section class="wrap block">
+  <p class="kicker">Interests</p>
+  <h2>Eight directions</h2>
+  <ul class="mosaic">
     {% for i in site.data.research.interests %}
-    <div><dt>{{ i.name }}</dt><dd>{{ i.note }}</dd></div>
+    <li class="tone-{% cycle 'navy', 'forest', 'teal', 'indigo', 'moss', 'clay', 'slate', 'forest' %}"><h3>{{ i.name }}</h3><p>{{ i.note }}</p></li>
     {% endfor %}
-  </dl>
+  </ul>
 </section>
 
-<section class="wrap section split">
-  <h2>Experience</h2>
-  <div class="prose">
-    {% for x in site.data.research.experience %}
-    <h3>{{ x.place }}</h3>
-    <p class="eyebrow">{{ x.role }}</p>
-    <p>{{ x.text }}</p>
-    {% endfor %}
+{% for x in site.data.research.experience %}
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Research experience</p>
+      <p class="big"><strong>4</strong><span>weeks inside a university NLP lab</span></p>
+    </div>
+    <div>
+      <h2>{{ x.place }}</h2>
+      <p class="statement">{{ x.text }}</p>
+    </div>
   </div>
 </section>
+{% endfor %}
 
 {% if site.data.research.publications.size > 0 %}
-<section class="wrap section split">
+<section class="wrap split chapter">
   <h2>Publications</h2>
   <ul class="entries">
     {% for p in site.data.research.publications %}
@@ -37,7 +43,7 @@ lede: Areas I am exploring. These are interests and experiences, not claims of p
 {% endif %}
 
 {% if site.data.research.updates.size > 0 %}
-<section class="wrap section split">
+<section class="wrap split chapter">
   <h2>Updates</h2>
   <ul class="entries">
     {% for u in site.data.research.updates %}
@@ -47,7 +53,10 @@ lede: Areas I am exploring. These are interests and experiences, not claims of p
 </section>
 {% endif %}
 
-<section class="wrap section split">
-  <h2>Open questions</h2>
-  {% include thinking.html %}
+<section class="block thinking">
+  <div class="wrap">
+    <p class="kicker">Unfinished</p>
+    <h2>Open questions</h2>
+    {% include thinking.html %}
+  </div>
 </section>

@@ -1,11 +1,8 @@
 ---
 title: Crop-Disease Leaf Diagnostics
 order: 1
-flagship: true
 category: AI · Machine learning · Agriculture
-summary: A coffee leaf disease classifier, and what it taught me about the distance between an accurate model and a reliable one.
 emblem: leaf
-thumb: leaf-thumb.webp
 resume: "Coffee leaf disease classifier (PyTorch, MobileNetV2): 400+ annotated images, 93.5% model accuracy, tested with 15 farmers with 88% field diagnostic precision."
 facts:
   - { label: Images annotated, value: "400+" }
@@ -24,8 +21,15 @@ gallery:
   - { src: leaf-not-sure.webp, alt: Not confident, so it says to consult an expert }
   - { src: leaf-refused.webp, alt: Refusing a leaf it does not support }
   - { src: leaf-library.webp, alt: Disease library }
+feature: true
+tone: 'forest'
+figure: '93.5%'
+figure_label: 'accuracy of the coffee leaf classifier'
+summary: 'A coffee leaf disease classifier that learned to say "ask an agronomist" when it is not sure.'
+shots: [leaf-result.webp, leaf-not-sure.webp, leaf-home.webp]
+shots_note: 'Screens from the later public app'
 ---
-## The real problem
+## The problem
 
 A farmer can see that a coffee leaf is unwell. Knowing what it is, and what to do next, often needs an expert who is not nearby. I wanted to find out how far a small model could help with that first question from a single photograph.
 
@@ -68,7 +72,7 @@ A later, separate Android app carries the same idea further. It covers coffee an
 
 None of its data was collected in Ethiopia. Data sources: BRACOL, JMuBEN, RoCoLe and PlantDoc (CC BY 4.0) and iBean (MIT). The small leaf picture on this site comes from BRACOL.
 
-## Where it could go next
+## Next
 
 - Test on photographs from Ethiopian fields, with labels confirmed by agronomists.
 - Give the guidance in Afaan Oromo and Amharic.

@@ -2,12 +2,13 @@
 title: Dodola Bot
 order: 3
 category: Automation · Software development
-summary: A Telegram bot that helps the Ifa Boru boarding school community share schedules, announcements and meeting information.
 emblem: bot
 resume: "Telegram bot distributing schedules, announcements and meeting information at Ifa Boru Special Boarding Secondary School."
 facts:
   - { label: Platform, value: Telegram }
   - { label: Community, value: Ifa Boru }
+tone: 'teal'
+summary: 'Schedules, announcements and meetings for my boarding school, sent through Telegram.'
 ---
 ## The practical problem
 
@@ -25,7 +26,7 @@ Passing on notices is repetitive and time-sensitive, which makes it a good job f
 
 More notifications are not automatically better. How should a school bot stay useful without interrupting study? My [notification study]({{ '/projects/information-spread/' | relative_url }}) is one attempt to think about that.
 
-## Where it could go next
+## Next
 
 - Let members choose which notices they receive.
 - Keep past announcements searchable.

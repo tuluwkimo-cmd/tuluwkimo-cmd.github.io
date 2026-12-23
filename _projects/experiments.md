@@ -2,8 +2,9 @@
 title: Independent Android and Educational Experiments
 order: 7
 category: Prototypes and experiments
-summary: Smaller builds and ideas in progress. Only finished things are described as finished.
 emblem: flask
+tone: 'slate'
+summary: 'Smaller builds, including WARKIM EXAM PREP and Warkim4Future.'
 ---
 ## Published
 
@@ -12,7 +13,3 @@ emblem: flask
 ## Other work
 
 - **Warkim4Future:** a school information website.
-
-## Room for what comes next
-
-New prototypes will be listed here as they are ready to show, along with what they taught me, including the ones that did not work.

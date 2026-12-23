@@ -2,14 +2,18 @@
 layout: page
 title: Leadership and community
 permalink: /community/
-heading: Leadership and community
-lede: For me leadership has meant teaching, organising, solving problems and creating opportunities for others.
+heading: Leading by teaching and organising
+lede: Opening doors for other students.
+focus: low
 ---
-<section class="wrap split chapter">
-  <h2>Roles</h2>
-  <ul class="entries">
+<section class="wrap block">
+  <ul class="mosaic wide">
     {% for r in site.data.leadership %}
-    <li><span class="when">{{ r.role }}</span><div><h3>{% if r.url %}<a href="{{ r.url | relative_url }}">{{ r.where }}</a>{% else %}{{ r.where }}{% endif %}</h3>{% if r.text %}<p>{{ r.text }}</p>{% endif %}</div></li>
+    <li class="tone-{% cycle 'forest', 'navy', 'clay', 'moss', 'teal', 'indigo' %}">
+      <p class="tag">{{ r.role }}</p>
+      <h3>{% if r.url %}<a href="{{ r.url | relative_url }}">{{ r.where }} <span aria-hidden="true">&rarr;</span></a>{% else %}{{ r.where }}{% endif %}</h3>
+      {% if r.text %}<p>{{ r.text }}</p>{% endif %}
+    </li>
     {% endfor %}
   </ul>
 </section>

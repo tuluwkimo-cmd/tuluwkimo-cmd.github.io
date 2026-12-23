@@ -2,7 +2,6 @@
 title: Offline Ethiopian Educational App
 order: 2
 category: Software engineering · Educational technology
-summary: An offline Android app with more than 23,000 previous examination questions, for students who cannot count on the internet.
 emblem: phone
 resume: "Offline Android app (Python, Kivy) with more than 23,000 previous examination questions and more than 500 monthly users."
 facts:
@@ -17,6 +16,13 @@ gallery:
   - { src: exam-question.webp, alt: The question screen }
   - { src: exam-result.webp, alt: Results and review }
   - { src: exam-progress.webp, alt: Progress over time }
+feature: true
+tone: 'navy'
+figure: '23,000+'
+figure_label: 'past exam questions, usable offline'
+summary: 'Exam practice on an Android phone, for students who cannot count on the internet.'
+shots: [exam-question.webp, exam-home.webp, exam-result.webp]
+shots_note: 'Pictured: WARKIM EXAM PREP, my newer exam app'
 ---
 ## The problem
 
@@ -36,7 +42,7 @@ Students practise past questions on their own phones, without needing a connecti
 
 [WARKIM EXAM PREP](https://tuluwkimo-cmd.github.io/warkim-exam-prep/) is a newer app of mine for Ethiopian Grade 12 students. It works offline, in the browser or as an Android app, with practice by subject, timed mock exams and a record of progress. Its questions are practice questions made for the app, not official examination papers.
 
-## Where it could go next
+## Next
 
 - Explanations that teach the idea behind each answer.
 - A way to pass question updates between phones without the internet.

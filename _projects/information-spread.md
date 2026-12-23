@@ -2,7 +2,6 @@
 title: Academic Information Spread and Network Analysis
 order: 6
 category: Mathematical modelling · Research
-summary: How do Telegram notifications affect study habits? A survey of 50 students, a logistic-growth model and a notification plan.
 emblem: curve
 resume: "Surveyed 50 students at Ifa Boru, applied logistic-growth modelling with least-squares fitting, and designed a three-level notification plan."
 facts:
@@ -10,6 +9,10 @@ facts:
   - { label: Model, value: Logistic growth }
   - { label: Fitting, value: Least squares }
   - { label: Outcome, value: Three-level plan }
+tone: 'indigo'
+figure: '50'
+figure_label: 'students surveyed'
+summary: 'How do Telegram alerts change the way students study? A survey, a model and a plan.'
 ---
 ## The question
 

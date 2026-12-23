@@ -2,7 +2,6 @@
 title: Digital Youth@Kokosa
 order: 5
 category: Digital inclusion · Community development
-summary: A rural technology initiative I co-founded, so that children with little access to computers get to learn on one.
 emblem: lab
 resume: "Co-founded a rural digital inclusion initiative: more than 150 elementary students trained, a municipal computer lab and internet access secured, six university mentors mobilised."
 facts:
@@ -10,6 +9,10 @@ facts:
   - { label: Elementary students trained, value: "150+" }
   - { label: University mentors, value: "6" }
   - { label: Secured, value: A computer lab and internet }
+tone: 'moss'
+figure: '150+'
+figure_label: 'children trained in computer literacy'
+summary: 'A computer lab, internet access and mentors for children with little access to technology.'
 ---
 ## Why it matters
 
@@ -21,11 +24,7 @@ Nobody learns to use a computer without one. Where access to technology is limit
 - Secured a municipal computer laboratory and internet access.
 - Mobilised six university mentors.
 
-## The human side
-
-A laboratory is only a room until someone sits down beside a child and shows them what is possible. Securing the machines and the connection mattered, and so did bringing in people to teach.
-
-## Where it could go next
+## Next
 
 - Keep lessons that still work when the connection drops.
 - Prepare older students to mentor younger ones, so the programme can carry on.

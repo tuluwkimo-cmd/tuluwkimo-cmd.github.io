@@ -8,8 +8,8 @@ Edit or add a file here on GitHub and commit. The site rebuilds by itself, usual
 
 | To change | Edit |
 |---|---|
-| Add a project | New file in `_projects/` (copy one and change it). `order` sets its place in the list. |
-| Achievements | `_data/recognition.yml` |
+| Add a project | New file in `_projects/` (copy one and change it). `order` sets its place; `tone` its colour (navy, forest, teal, moss, indigo, clay, slate); `figure` and `figure_label` its big number. |
+| Achievements | `_data/recognition.yml` (`mark` is the big word or number) |
 | Publications and research updates | `_data/research.yml` |
 | Home page questions | `_data/thinking.yml` |
 | Timeline | `_data/timeline.yml` |

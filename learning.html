@@ -2,23 +2,31 @@
 layout: page
 title: Skills and learning
 permalink: /learning/
-heading: Skills and learning beyond the classroom
-lede: Only tools I have actually worked with, and subjects I have studied on my own. No percentages, no progress bars.
+heading: Learning beyond the classroom
+lede: Tools I work with, and subjects I have studied on my own.
+focus: mid
 ---
-<section class="wrap split chapter">
-  <h2>Skills</h2>
-  <dl class="beyond">
+<section class="wrap block">
+  <p class="kicker">Skills</p>
+  <h2>What I work with</h2>
+  <ul class="mosaic wide">
     {% for g in site.data.skills %}
-    <div><dt>{{ g.group }}</dt><dd><ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul></dd></div>
+    <li class="tone-{% cycle 'navy', 'forest', 'teal' %}">
+      <h3>{{ g.group }}</h3>
+      <ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul>
+    </li>
     {% endfor %}
-  </dl>
+  </ul>
 </section>
 
-<section class="wrap section split">
-  <h2>Studied independently</h2>
-  <dl class="beyond">
-    {% for g in site.data.learning %}
-    <div><dt>{{ g.group }}</dt><dd><ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul></dd></div>
-    {% endfor %}
-  </dl>
+<section class="block thinking">
+  <div class="wrap">
+    <p class="kicker">On my own</p>
+    <h2>Studied independently</h2>
+    <dl class="tiles">
+      {% for g in site.data.learning %}
+      <div><dt>{{ g.group }}</dt>{% for s in g.items %}<dd>{{ s }}</dd>{% endfor %}</div>
+      {% endfor %}
+    </dl>
+  </div>
 </section>

@@ -1,6 +1,12 @@
 <footer class="site-foot">
+  {% unless page.url == "/contact/" %}
+  <div class="wrap">
+    <h2>If these questions are yours too, let's talk.</h2>
+    <p><a class="button accent" href="{{ '/contact/' | relative_url }}">Get in touch</a></p>
+  </div>
+  {% endunless %}
   <div class="wrap foot-row">
-    <p><span class="foot-name">Tulu Wario Kimo</span><br>{{ site.data.profile.location }}</p>
+    <p>Tulu Wario Kimo &middot; {{ site.data.profile.location }}</p>
     <ul>
       <li><a href="https://github.com/{{ site.data.profile.github }}">GitHub</a></li>
       <li><a href="https://t.me/{{ site.data.profile.telegram }}">Telegram</a></li>

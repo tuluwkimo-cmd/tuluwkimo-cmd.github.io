@@ -2,15 +2,30 @@
 layout: default
 ---
 <article>
-  <header class="wrap page-head">
-    <p class="eyebrow"><a href="{{ '/projects/' | relative_url }}">Projects</a> / {{ page.category }}</p>
-    <h1>{{ page.title }}</h1>
-    <p class="lede">{{ page.summary }}</p>
-    {% if page.links %}
-    <p class="actions">
-      {% for l in page.links %}<a class="button{% unless forloop.first %} ghost{% endunless %}" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
-    </p>
-    {% endif %}
+  <header class="page-head tone-{{ page.tone | default: 'navy' }}">
+    <div class="wrap head-split">
+      <div>
+        <p class="kicker"><a href="{{ '/projects/' | relative_url }}">Projects</a> / {{ page.category }}</p>
+        <h1>{{ page.title }}</h1>
+        <p class="lede">{{ page.summary }}</p>
+        {% if page.links %}
+        <p class="actions">
+          {% for l in page.links %}<a class="button {% if forloop.first %}accent{% else %}glass{% endif %}" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+        </p>
+        {% endif %}
+      </div>
+      <div class="head-art">
+        {% if page.shots %}
+        <figure class="fan">
+          <div>{% for s in page.shots %}<img src="{{ '/assets/img/' | append: s | relative_url }}" alt="" width="540" height="960">{% endfor %}</div>
+          {% if page.shots_note %}<figcaption>{{ page.shots_note }}</figcaption>{% endif %}
+        </figure>
+        {% else %}
+        {% include emblem.html name=page.emblem %}
+        {% if page.figure %}<p class="big"><strong>{{ page.figure }}</strong><span>{{ page.figure_label }}</span></p>{% endif %}
+        {% endif %}
+      </div>
+    </div>
   </header>
 
   {% if page.facts %}
@@ -19,13 +34,10 @@ layout: default
   </dl>
   {% endif %}
 
-  <div class="wrap split body-split">
-    <div class="side" aria-hidden="true">{% include emblem.html name=page.emblem thumb=page.thumb %}</div>
-    <div class="prose">{{ content }}</div>
-  </div>
+  <div class="wrap prose body">{{ content }}</div>
 
   {% if page.gallery %}
-  <section class="wrap section" aria-labelledby="shots">
+  <section class="wrap block" aria-labelledby="shots">
     <h2 id="shots">{{ page.gallery_title | default: "Screenshots" }}</h2>
     {% if page.gallery_note %}<p class="muted">{{ page.gallery_note }}</p>{% endif %}
     <ul class="gallery">
@@ -42,7 +54,7 @@ layout: default
   {% assign all = site.projects | sort: "order" %}
   {% assign next = all | first %}
   {% for p in all %}{% if p.url == page.url %}{% unless forloop.last %}{% assign next = all[forloop.index] %}{% endunless %}{% endif %}{% endfor %}
-  <nav class="wrap next" aria-label="Next project">
-    <a href="{{ next.url | relative_url }}"><span class="eyebrow">Next project</span><span class="next-title">{{ next.title }} <span aria-hidden="true">&rarr;</span></span></a>
+  <nav class="next tone-{{ next.tone | default: 'navy' }}" aria-label="Next project">
+    <a class="wrap" href="{{ next.url | relative_url }}"><span class="kicker">Next project</span><span class="next-title">{{ next.title }} <span aria-hidden="true">&rarr;</span></span></a>
   </nav>
 </article>
