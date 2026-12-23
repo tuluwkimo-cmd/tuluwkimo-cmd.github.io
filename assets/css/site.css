@@ -72,7 +72,7 @@ a { color: inherit; text-decoration-color: var(--green); text-underline-offset: 
 .hero::after, .photo-head::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(8, 15, 30, .94) 0%, rgba(8, 15, 30, .62) 38%, rgba(8, 15, 30, .05) 70%); }
 .hero-content { position: relative; z-index: 1; padding-bottom: 3.5rem; }
 .hero h1 { max-width: 13em; text-shadow: 0 2px 24px rgba(0, 0, 0, .35); }
-.hero .kicker { color: var(--mint); }
+.hero .kicker { color: var(--mint); display: block; font-family: var(--sans); line-height: 1.5; margin-bottom: 1rem; text-shadow: none; }
 .hero-caption { font: italic 400 .95rem var(--serif); opacity: .85; text-align: right; margin: 1.5rem 0 -1.5rem; }
 
 .intro { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 3.5rem; align-items: center; padding: 5rem 0; }
@@ -336,6 +336,8 @@ h2 + .mosaic.wide { margin-top: 2rem; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem .9rem; }
   .shots { padding: 2rem 1rem 1.25rem; }
   .hero-content { padding-bottom: 2.5rem; }
+  .head-row { column-gap: .6rem; }
+  .brand { font-size: 1.1rem; }
 }
 
 @media print {

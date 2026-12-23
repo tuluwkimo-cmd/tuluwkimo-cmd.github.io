@@ -27,15 +27,34 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Tulu Wario Kimo",
-  "url": {{ '/' | absolute_url | jsonify }},
-  "image": {{ '/assets/img/portrait.webp' | absolute_url | jsonify }},
-  "description": {{ site.description | strip_newlines | jsonify }},
-  "address": {"@type": "PostalAddress", "addressRegion": "Oromia", "addressCountry": "ET"},
-  "alumniOf": "Ifa Boru Special Boarding Secondary School",
-  "knowsAbout": ["Computer science", "Artificial intelligence", "Machine learning", "Mathematics", "Educational technology"],
-  "sameAs": ["https://github.com/{{ site.data.profile.github }}", "https://t.me/{{ site.data.profile.telegram }}"]
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ '/#website' | absolute_url | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "name": "Tulu Wario Kimo"
+    },
+    {
+      "@type": "ProfilePage",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "isPartOf": {"@id": {{ '/#website' | absolute_url | jsonify }}},
+      "mainEntity": {"@id": {{ '/#person' | absolute_url | jsonify }}}
+    },
+    {
+      "@type": "Person",
+      "@id": {{ '/#person' | absolute_url | jsonify }},
+      "name": "Tulu Wario Kimo",
+      "givenName": "Tulu",
+      "alternateName": "Tulu Wario",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "image": {{ '/assets/img/portrait.webp' | absolute_url | jsonify }},
+      "description": {{ site.description | strip_newlines | jsonify }},
+      "address": {"@type": "PostalAddress", "addressRegion": "Oromia", "addressCountry": "ET"},
+      "alumniOf": "Ifa Boru Special Boarding Secondary School",
+      "knowsAbout": ["Computer science", "Artificial intelligence", "Machine learning", "Mathematics", "Educational technology"],
+      "sameAs": ["https://github.com/{{ site.data.profile.github }}", "https://t.me/{{ site.data.profile.telegram }}"]
+    }
+  ]
 }
 </script>
 {% endif %}
