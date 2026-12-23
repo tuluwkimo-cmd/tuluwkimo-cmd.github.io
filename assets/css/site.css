@@ -51,7 +51,7 @@ a { color: inherit; text-decoration-color: var(--amber); text-underline-offset: 
 .site-head { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--rule); }
 .head-row { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.5rem; min-height: 66px; }
 .brand { display: flex; align-items: center; gap: .6rem; font: 600 1.15rem var(--serif); text-decoration: none; margin-right: auto; }
-.brand svg { color: var(--amber); }
+.monogram { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 .55rem; border-radius: 9px; background: var(--navy); color: var(--sun); font: 700 .95rem var(--serif); letter-spacing: .03em; }
 .head-tools { display: flex; gap: .5rem; order: 3; align-items: center; }
 .resume-btn { font: 600 .88rem var(--sans); border: 1.5px solid var(--amber); color: var(--amber); border-radius: 8px; padding: .4rem .85rem; text-decoration: none; }
 .resume-btn:hover { background: var(--amber); color: var(--paper); }
