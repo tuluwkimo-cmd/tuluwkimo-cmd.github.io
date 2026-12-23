@@ -16,7 +16,7 @@
     var count = film.querySelector('.count');
     var n = scenes.length;
     film.classList.add('live');
-    film.style.height = (n * 70 + 100) + 'vh';
+    film.style.height = (n * 55 + 100) + 'vh';
     var travel = function () { return film.offsetHeight - stage.offsetHeight; };
     var headHeight = function () { return parseFloat(getComputedStyle(stage).top) || 0; };
     drawFilm = function () {

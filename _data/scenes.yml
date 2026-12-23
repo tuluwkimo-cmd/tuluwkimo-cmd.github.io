@@ -14,10 +14,24 @@
   title: Then worked it through by the river
   text: Koriftu, a rural village where access to education and the internet was limited.
 - kind: art
+  image: art/bridge.svg
+  alt: Illustration of a signal on a hill flowing into code, AI models, apps, farming and teaching
+  title: From one signal to building my own
+  text: The search for a connection became a habit of building technology.
+- kind: art
   image: art/desk.svg
   alt: Illustration of a study desk at night with a lamp, notebook and laptop
   title: "2021: Ifa Boru boarding school"
   text: A new academic journey, leadership, and helping other students.
+- kind: art
+  image: art/code.svg
+  alt: Illustration of training code and a neural network reading a coffee leaf
+  title: Teaching a model to read a leaf
+  text: PyTorch and MobileNetV2, trained on more than 400 annotated coffee leaf images.
+- kind: screens
+  title: Apps that work without the internet
+  text: Exam practice for students, and leaf diagnosis for farmers.
+  shots: [exam-question.webp, leaf-result.webp, exam-home.webp, leaf-not-sure.webp, exam-result.webp]
 - kind: art
   image: art/class.svg
   alt: Illustration of a lesson at a chalkboard

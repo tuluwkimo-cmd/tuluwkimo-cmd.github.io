@@ -5,6 +5,9 @@
       {% if s.kind == "portrait" %}
       <img class="backdrop zoom" src="{{ '/assets/img/hill-1280.webp' | relative_url }}" alt="" loading="lazy">
       <img class="face" src="{{ '/assets/img/' | append: s.image | relative_url }}" alt="{{ s.alt }}" width="392" height="496" loading="lazy">
+      {% elsif s.kind == "screens" %}
+      <img class="backdrop" src="{{ '/assets/img/art/circuit.svg' | relative_url }}?v={{ site.time | date: '%s' }}" alt="" loading="lazy">
+      <div class="phones">{% for p in s.shots %}<img src="{{ '/assets/img/' | append: p | relative_url }}" alt="" width="540" height="960" loading="lazy">{% endfor %}</div>
       {% elsif s.kind == "hero" %}
       <img class="picture zoom" src="{{ '/assets/img/' | append: s.image | relative_url }}" srcset="{{ '/assets/img/hill-960.webp' | relative_url }} 960w, {{ '/assets/img/hill-1280.webp' | relative_url }} 1280w, {{ '/assets/img/hill-1920.webp' | relative_url }} 1920w" sizes="(max-width: 700px) 220vw, 100vw" alt="{{ s.alt }}" width="1920" height="1080">
       {% else %}
@@ -13,6 +16,7 @@
 
       {% if s.kind == "signal" %}<span class="rings" aria-hidden="true"><i></i><i></i><i></i></span>{% endif %}
       {% if s.kind == "art" %}<span class="art-tag">Illustration</span>{% endif %}
+      {% if s.kind == "screens" %}<span class="art-tag">Screens from WARKIM EXAM PREP and the leaf app</span>{% endif %}
 
       {% if s.kind == "hero" %}
       <div class="wrap hero-copy">
@@ -32,6 +36,6 @@
       <ol class="dots">{% for s in site.data.scenes %}<li><button type="button" aria-label="Scene {{ forloop.index }}"></button></li>{% endfor %}</ol>
       <p class="count" aria-hidden="true"></p>
     </div>
-    <a class="skip-story" href="#about">Skip the story &darr;</a>
+    <a class="skip-story" href="#path">Skip the story &darr;</a>
   </div>
 </section>

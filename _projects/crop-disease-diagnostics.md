@@ -57,6 +57,11 @@ A farmer can see that a coffee leaf is unwell. Knowing what it is, and what to d
 
 ## Methodology
 
+<figure class="story-art">
+<img src="{{ '/assets/img/art/code.svg' | relative_url }}?v={{ site.time | date: '%s' }}" alt="Illustration of training code and a neural network reading a coffee leaf" width="1600" height="900" loading="lazy">
+<figcaption>Illustration of the approach</figcaption>
+</figure>
+
 I developed this project independently.
 
 1. **Annotation.** I annotated more than 400 coffee leaf images.

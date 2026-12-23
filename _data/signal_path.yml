@@ -1,0 +1,25 @@
+# "From a signal on a hill to the things I build". One line per connection.
+- cause: A phone signal only at the top of a hill
+  result: An exam app that works offline
+  url: /projects/offline-exam-app/
+  image: exam-home.webp
+- cause: Farming is the life around me
+  result: AI that reads coffee leaves
+  url: /projects/crop-disease-diagnostics/
+  image: leaf-not-sure.webp
+- cause: Explanations that were hard to reach
+  result: Free lessons for rural students
+  url: /projects/warkim-steam-squad/
+  image: art/class.svg
+- cause: Children with little access to computers
+  result: A computer lab and mentors in Kokosa
+  url: /projects/digital-youth-kokosa/
+  image: art/lab.svg
+- cause: School news that travels unevenly
+  result: A Telegram bot for notices
+  url: /projects/dodola-bot/
+  image: art/bot.svg
+- cause: Questions about how students study
+  result: A model of how messages spread
+  url: /projects/information-spread/
+  image: art/network.svg
