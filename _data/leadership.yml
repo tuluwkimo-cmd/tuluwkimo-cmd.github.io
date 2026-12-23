@@ -1,0 +1,18 @@
+- role: Captain
+  where: Ethiopia's National Informatics Olympiad Team
+- role: President
+  where: Ifa Boru IT Department and Coding Club
+- role: Founder
+  where: Warkim STEAM Squad
+  url: /projects/warkim-steam-squad/
+  text: A free initiative in mathematics, science and coding for rural students.
+- role: Co-founder
+  where: Digital Youth@Kokosa
+  url: /projects/digital-youth-kokosa/
+  text: A rural technology initiative for computer literacy and access.
+- role: Captain and defender
+  where: Varsity soccer team
+  text: Two years as team captain and starting defender.
+- role: Organiser
+  where: Student financial support initiative
+  text: Mutual aid among students.

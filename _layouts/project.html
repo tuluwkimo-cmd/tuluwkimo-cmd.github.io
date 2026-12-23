@@ -1,0 +1,48 @@
+---
+layout: default
+---
+<article>
+  <header class="wrap page-head">
+    <p class="eyebrow"><a href="{{ '/projects/' | relative_url }}">Projects</a> / {{ page.category }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.summary }}</p>
+    {% if page.links %}
+    <p class="actions">
+      {% for l in page.links %}<a class="button{% unless forloop.first %} ghost{% endunless %}" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    </p>
+    {% endif %}
+  </header>
+
+  {% if page.facts %}
+  <dl class="wrap facts">
+    {% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}
+  </dl>
+  {% endif %}
+
+  <div class="wrap split body-split">
+    <div class="side" aria-hidden="true">{% include emblem.html name=page.emblem thumb=page.thumb %}</div>
+    <div class="prose">{{ content }}</div>
+  </div>
+
+  {% if page.gallery %}
+  <section class="wrap section" aria-labelledby="shots">
+    <h2 id="shots">{{ page.gallery_title | default: "Screenshots" }}</h2>
+    {% if page.gallery_note %}<p class="muted">{{ page.gallery_note }}</p>{% endif %}
+    <ul class="gallery">
+      {% for g in page.gallery %}
+      <li><figure>
+        <a href="{{ '/assets/img/' | append: g.src | relative_url }}"><img src="{{ '/assets/img/' | append: g.src | relative_url }}" alt="{{ g.alt }}" width="540" height="960" loading="lazy"></a>
+        <figcaption>{{ g.alt }}</figcaption>
+      </figure></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% assign all = site.projects | sort: "order" %}
+  {% assign next = all | first %}
+  {% for p in all %}{% if p.url == page.url %}{% unless forloop.last %}{% assign next = all[forloop.index] %}{% endunless %}{% endif %}{% endfor %}
+  <nav class="wrap next" aria-label="Next project">
+    <a href="{{ next.url | relative_url }}"><span class="eyebrow">Next project</span><span class="next-title">{{ next.title }} <span aria-hidden="true">&rarr;</span></span></a>
+  </nav>
+</article>

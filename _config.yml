@@ -1,0 +1,21 @@
+title: Tulu Wario Kimo
+description: >-
+  Tulu Wario Kimo, a computer science learner and technology builder from Oromia, Ethiopia,
+  working on AI, mathematics, offline educational software and community learning.
+url: https://tuluwkimo-cmd.github.io
+baseurl: ""
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+exclude:
+  - README.md

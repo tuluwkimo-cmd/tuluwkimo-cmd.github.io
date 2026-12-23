@@ -1,0 +1,23 @@
+# Oldest first. Add "ahead: true" for something that has not happened yet.
+- when: Koriftu
+  title: Early beginnings
+  text: Discovering education and learning to find answers despite limited resources.
+- when: "2021"
+  title: Ifa Boru
+  text: Entering special boarding school and beginning a new academic journey.
+- when: "2023"
+  title: Leadership and STEAM
+  text: Mathematics and science achievements, coding, and educational initiatives.
+- when: "2025"
+  title: Academic milestone
+  text: Graduation with a 95.39 average, and 576.25/600 in the university entrance examination.
+- when: 2025 – 2026
+  title: Building and researching
+  text: NLP internship, software development, a programming competition and community initiatives.
+- when: "2026"
+  title: International recognition
+  text: Pan-African Informatics Olympiad bronze medal and NASA Space Apps Challenge recognition.
+- when: "2027"
+  title: Next chapter
+  text: Preparing to pursue undergraduate studies in Computer Science.
+  ahead: true

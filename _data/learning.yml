@@ -1,0 +1,9 @@
+# Add a subject to a list as you study it.
+- group: Mathematics
+  items: [Calculus I–III, Linear Algebra]
+- group: Computing
+  items: [Python, Java]
+- group: Science and engineering
+  items: [Advanced Chemistry, Advanced Physics, Introduction to Engineering]
+- group: Thought and language
+  items: [Philosophy, English and Communication]

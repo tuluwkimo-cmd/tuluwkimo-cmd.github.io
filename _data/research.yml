@@ -1,0 +1,37 @@
+interests:
+  - name: Artificial Intelligence
+    note: How to make it useful where it has to run, on a modest phone and a weak connection.
+  - name: Machine Learning
+    note: Training small models and being honest about what their scores mean.
+  - name: Natural Language Processing
+    note: Tools that handle Ethiopian languages well.
+  - name: Computer Vision
+    note: Reading signs of disease from a leaf photograph, including when not to answer.
+  - name: Mathematical Modelling
+    note: Describing how information spreads, then testing the description against data.
+  - name: Educational Technology
+    note: Practice and explanation that do not depend on a signal.
+  - name: Offline-first Software
+    note: Designing for the connection people actually have.
+  - name: Human-centred Technology
+    note: Keeping experts and users in the decision, and saying plainly what a system does not know.
+
+experience:
+  - place: Computer Science NLP Lab, Addis Ababa University
+    role: Four-week research internship
+    text: >-
+      Worked with PhD researchers and faculty on Python scripts for parsing and aligning
+      Amharic–English bilingual datasets for NLP models.
+
+# To add a publication, replace [] with blocks like:
+#   - year: 2027
+#     title: Title of the paper
+#     detail: Where it appeared
+#     url: https://example.org/paper
+publications: []
+
+# To add a research update, replace [] with blocks like:
+#   - date: March 2027
+#     title: What happened
+#     text: A few sentences.
+updates: []

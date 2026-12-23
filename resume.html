@@ -1,0 +1,72 @@
+---
+layout: default
+title: Résumé
+permalink: /resume/
+description: Résumé of Tulu Wario Kimo — education, research experience, projects, leadership, recognition and skills.
+---
+<article class="wrap resume">
+  <header class="resume-head">
+    <div>
+      <h1>Tulu Wario Kimo</h1>
+      <p>{{ site.data.profile.location }}</p>
+      <p>tuluwkimo-cmd.github.io &middot; github.com/{{ site.data.profile.github }} &middot; Telegram @{{ site.data.profile.telegram }}</p>
+    </div>
+    <p class="no-print"><button type="button" class="button" data-print>Print or save as PDF</button></p>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p>Aspiring computer scientist, AI researcher and technology builder. Interested in artificial intelligence, mathematics, engineering and making education and useful technology more accessible in underserved communities.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <h3>Dodola Ifa Boru Special Boarding Secondary School</h3>
+    <p>2021 – June 2025. Academic average 95.39/100, ranked 3rd of 125.</p>
+    <p>Ethiopian University Entrance Examination: 576.25/600. SAT: 1540.</p>
+  </section>
+
+  <section>
+    <h2>Research experience</h2>
+    {% for x in site.data.research.experience %}
+    <h3>{{ x.place }}</h3>
+    <p>{{ x.role }}. {{ x.text }}</p>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Selected projects</h2>
+    <ul>
+      {% assign all = site.projects | sort: "order" %}
+      {% for p in all %}{% if p.resume %}<li><strong>{{ p.title }}.</strong> {{ p.resume }}</li>{% endif %}{% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Recognition</h2>
+    <ul>
+      {% for g in site.data.recognition %}{% unless g.group == "Examinations and study" %}{% for i in g.items %}
+      <li><strong>{{ i.title }}</strong>{% if i.year != "" %} ({{ i.year }}){% endif %}. {{ i.detail }}.</li>
+      {% endfor %}{% endunless %}{% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Leadership</h2>
+    <ul>
+      {% for r in site.data.leadership %}<li>{{ r.role }}, {{ r.where }}</li>{% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      {% for g in site.data.skills %}<li><strong>{{ g.group }}:</strong> {{ g.items | join: ", " }}</li>{% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Independent study</h2>
+    <p>{% for g in site.data.learning %}{{ g.items | join: ", " }}{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
+  </section>
+</article>

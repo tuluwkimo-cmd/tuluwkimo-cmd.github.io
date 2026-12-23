@@ -1,0 +1,72 @@
+---
+layout: page
+title: My story
+permalink: /story/
+eyebrow: My story
+heading: From a village hill to the world of computer science.
+lede: A learner who became a builder, and a builder who believes knowledge should be shared.
+---
+<section class="wrap split chapter">
+  <h2>Koriftu</h2>
+  <div class="prose">
+    <p>I grew up in Koriftu, a rural village in Ethiopia. Access to education was limited, and so was reliable internet. My mother encouraged me to pursue education despite the limitations around us.</p>
+    <p>At one point I had to climb a hill behind my village to find a phone signal, search for mathematical explanations, and return to the riverbank to work through the problems. The signal brought the explanation. The understanding came afterwards, by working. I still think technology should behave that way: bring knowledge close, then leave room to think.</p>
+  </div>
+</section>
+
+<figure class="wrap hill-photo">
+  <img src="{{ '/assets/img/hill-1280.webp' | relative_url }}"
+    srcset="{{ '/assets/img/hill-640.webp' | relative_url }} 640w, {{ '/assets/img/hill-960.webp' | relative_url }} 960w, {{ '/assets/img/hill-1280.webp' | relative_url }} 1280w"
+    sizes="(min-width: 1120px) 1080px, 100vw"
+    alt="A green ridge with terraced fields, a few houses and rows of trees, with misty hills behind" width="1280" height="720" loading="lazy">
+  <figcaption>The hill I come from.</figcaption>
+</figure>
+
+<section class="wrap split chapter">
+  <h2>Dodola</h2>
+  <div class="prose">
+    <p>In 2021 I entered Dodola Ifa Boru Special Boarding School. There I developed academically, became involved in leadership and started helping other students.</p>
+    <p>Some of my work began with questions from that community: how to get school information to people, which became <a href="{{ '/projects/dodola-bot/' | relative_url }}">Dodola Bot</a>, and how phone notifications affect the way students study, which became a <a href="{{ '/projects/information-spread/' | relative_url }}">modelling study</a>.</p>
+    <p>I graduated in June 2025 with an academic average of 95.39 out of 100, ranked 3rd of 125 students.</p>
+  </div>
+</section>
+
+<section class="wrap split chapter">
+  <h2>The year between</h2>
+  <div class="prose">
+    <p>After graduation I spent a gap year working on my family's farm. Alongside that work I kept studying, developed software, took part in competitions and taught students. Responsibility at home did not switch curiosity off; the year held both.</p>
+  </div>
+</section>
+
+<section class="wrap split chapter">
+  <h2>Where this is going</h2>
+  <div class="prose">
+    <p>I want to study computer science and grow into a researcher who builds things that work where people actually are. I am still early. What I can describe is how I work: learn a thing properly, build to find where the idea breaks, and teach what I understand.</p>
+    <p>I believe knowledge should not depend on where someone is born or how easily they can access the internet.</p>
+  </div>
+</section>
+
+<section class="wrap section split" aria-labelledby="timeline-title">
+  <h2 id="timeline-title">Timeline</h2>
+  <ol class="timeline">
+    {% for e in site.data.timeline %}
+    <li class="reveal{% if e.ahead %} ahead{% endif %}">
+      <p class="when">{{ e.when }}</p>
+      <h3>{{ e.title }}</h3>
+      <p>{{ e.text }}</p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="wrap section split" id="beyond" aria-labelledby="beyond-title">
+  <div>
+    <h2 id="beyond-title">Beyond the code</h2>
+    <p class="muted">The person behind the technical projects.</p>
+  </div>
+  <dl class="beyond">
+    {% for b in site.data.beyond %}
+    <div><dt>{{ b.title }}</dt><dd>{{ b.text }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>

@@ -1,0 +1,16 @@
+{% assign all = site.projects | sort: "order" %}
+<ul class="plist">
+  {% for p in all %}{% unless include.skip_flagship and p.flagship %}
+  <li class="reveal">
+    <a href="{{ p.url | relative_url }}">
+      {% include emblem.html name=p.emblem thumb=p.thumb %}
+      <span class="p-text">
+        <span class="eyebrow">{{ p.category }}</span>
+        <span class="p-title">{{ p.title }}</span>
+        <span class="p-summary">{{ p.summary }}</span>
+      </span>
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+    </a>
+  </li>
+  {% endunless %}{% endfor %}
+</ul>

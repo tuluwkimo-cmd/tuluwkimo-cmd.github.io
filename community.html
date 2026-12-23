@@ -1,0 +1,15 @@
+---
+layout: page
+title: Leadership and community
+permalink: /community/
+heading: Leadership and community
+lede: For me leadership has meant teaching, organising, solving problems and creating opportunities for others.
+---
+<section class="wrap split chapter">
+  <h2>Roles</h2>
+  <ul class="entries">
+    {% for r in site.data.leadership %}
+    <li><span class="when">{{ r.role }}</span><div><h3>{% if r.url %}<a href="{{ r.url | relative_url }}">{{ r.where }}</a>{% else %}{{ r.where }}{% endif %}</h3>{% if r.text %}<p>{{ r.text }}</p>{% endif %}</div></li>
+    {% endfor %}
+  </ul>
+</section>

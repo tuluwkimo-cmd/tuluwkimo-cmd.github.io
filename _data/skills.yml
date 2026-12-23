@@ -1,0 +1,6 @@
+- group: Programming
+  items: [Python, C++, Java]
+- group: AI and research
+  items: [PyTorch, MobileNetV2, Machine learning, Computer vision, NLP data processing]
+- group: Development
+  items: [Android with Python and Kivy, Telegram bot development, Data analysis, Mathematical modelling]

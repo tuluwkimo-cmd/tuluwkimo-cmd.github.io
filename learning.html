@@ -1,0 +1,24 @@
+---
+layout: page
+title: Skills and learning
+permalink: /learning/
+heading: Skills and learning beyond the classroom
+lede: Only tools I have actually worked with, and subjects I have studied on my own. No percentages, no progress bars.
+---
+<section class="wrap split chapter">
+  <h2>Skills</h2>
+  <dl class="beyond">
+    {% for g in site.data.skills %}
+    <div><dt>{{ g.group }}</dt><dd><ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul></dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section class="wrap section split">
+  <h2>Studied independently</h2>
+  <dl class="beyond">
+    {% for g in site.data.learning %}
+    <div><dt>{{ g.group }}</dt><dd><ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul></dd></div>
+    {% endfor %}
+  </dl>
+</section>

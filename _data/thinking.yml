@@ -1,0 +1,13 @@
+# Questions shown on the home page and the research page. Add a new block to add a question.
+- question: Can AI tutors explain concepts instead of simply providing answers?
+  context: Related to educational technology
+  url: /research/
+- question: How can machine learning become more reliable for smallholder farmers?
+  context: Started by the leaf diagnostics project
+  url: /projects/crop-disease-diagnostics/
+- question: How can educational applications work effectively without internet access?
+  context: Behind the offline educational app
+  url: /projects/offline-exam-app/
+- question: How can local languages become better represented in AI systems?
+  context: From my time at the AAU NLP Lab
+  url: /research/

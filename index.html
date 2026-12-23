@@ -1,0 +1,99 @@
+---
+layout: default
+title: Home
+---
+<section class="wrap hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <p class="eyebrow">{{ site.data.profile.location }} &middot; Computer science, AI, mathematics</p>
+    <h1 id="hero-title">Building technology that brings knowledge closer.</h1>
+    <p class="lede">I'm Tulu Wario Kimo, a computer science enthusiast and technology builder from Oromia, Ethiopia. My interests lie at the intersection of artificial intelligence, mathematics, education, and practical problem-solving. I build tools, explore ideas, and share what I learn to make knowledge more accessible.</p>
+    <p class="actions">
+      <a class="button" href="#projects">See the projects</a>
+      <a class="button ghost" href="{{ '/story/' | relative_url }}">Read my story</a>
+      <a class="button ghost" href="{{ '/resume/' | relative_url }}">Résumé</a>
+    </p>
+    <p class="profiles">
+      <a href="https://github.com/{{ site.data.profile.github }}">GitHub</a>
+      <a href="https://t.me/{{ site.data.profile.telegram }}">Telegram</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </p>
+  </div>
+  <figure class="portrait">
+    <img src="{{ '/assets/img/portrait.webp' | relative_url }}" alt="Portrait of Tulu Wario Kimo" width="392" height="496">
+    <figcaption>Tulu Wario Kimo</figcaption>
+  </figure>
+</section>
+
+<section class="wrap hill" aria-labelledby="hill-title">
+  <figure class="hill-photo">
+    <img src="{{ '/assets/img/hill-1280.webp' | relative_url }}"
+      srcset="{{ '/assets/img/hill-640.webp' | relative_url }} 640w, {{ '/assets/img/hill-960.webp' | relative_url }} 960w, {{ '/assets/img/hill-1280.webp' | relative_url }} 1280w"
+      sizes="(min-width: 1120px) 1080px, 100vw"
+      alt="A green ridge with terraced fields, a few houses and rows of trees, with misty hills behind" width="1280" height="720">
+    <figcaption>The hill I come from.</figcaption>
+  </figure>
+  <div class="split note">
+    <h2 id="hill-title">A walk for one explanation</h2>
+    <div>
+      <p class="pull">At one point I had to climb a hill behind my village to find a phone signal, search for a mathematical explanation, and return to the riverbank to work through the problems.</p>
+      <figure class="ridge reveal">
+        <svg viewBox="0 0 640 220" role="img" aria-label="A drawing of a hill with a phone signal at its top and a river at its foot, with a path from one to the other">
+          <path class="land" d="M0 180 C70 178 110 160 160 126 C205 94 225 56 270 52 C315 50 335 92 380 122 C425 152 460 172 515 186 L640 188"/>
+          <path class="walk draw" pathLength="1" d="M70 170 C130 160 165 135 195 108 C225 80 240 50 270 42 C300 50 318 90 362 128 C405 164 450 190 500 198"/>
+          <path class="signal" d="M255 30 a22 22 0 0 1 30 0 M245 19 a38 38 0 0 1 50 0 M235 8 a54 54 0 0 1 70 0"/>
+          <path class="river" d="M430 208 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0"/>
+          <circle cx="70" cy="170" r="5"/><circle cx="270" cy="42" r="5"/><circle cx="500" cy="198" r="5"/>
+        </svg>
+        <figcaption><ol class="steps"><li>Climb for a signal</li><li>Search for the explanation</li><li>Work it through by the river</li></ol></figcaption>
+      </figure>
+      <p>Much of what I build now starts from that walk: knowledge should not depend on where someone is born or how easily they can reach the internet.</p>
+      <p><a class="more" href="{{ '/story/' | relative_url }}">The whole story <span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="projects" aria-labelledby="projects-title">
+  <p class="eyebrow">Projects</p>
+  <h2 id="projects-title">Things I have built, and the people they are for</h2>
+
+  {% assign flagship = site.projects | where: "flagship", true | first %}
+  {% if flagship %}
+  <article class="flagship reveal">
+    <div>
+      <p class="eyebrow">Flagship &middot; {{ flagship.category }}</p>
+      <h3><a href="{{ flagship.url | relative_url }}">{{ flagship.title }}</a></h3>
+      <p>{{ flagship.summary }}</p>
+      <p>After an agronomist showed me a case the model had got wrong, I changed it to advise consulting an agronomist when it was not confident enough. Saying &ldquo;I am not sure&rdquo; is part of the answer.</p>
+      <p><a class="more" href="{{ flagship.url | relative_url }}">Problem, method, testing and limits <span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+    <figure class="phone">
+      <img src="{{ '/assets/img/leaf-not-sure.webp' | relative_url }}" alt="App screen saying it is not confident and advising another photograph or an agricultural expert" width="540" height="960" loading="lazy">
+      <figcaption>The &ldquo;not sure&rdquo; screen in the later public app</figcaption>
+    </figure>
+  </article>
+  {% endif %}
+
+  {% include project-list.html skip_flagship=true %}
+</section>
+
+<section class="wrap section split" aria-labelledby="strands-title">
+  <h2 id="strands-title">Three things, one habit</h2>
+  <dl class="strands">
+    <div><dt>Building</dt><dd>Technology that solves practical problems, especially where connections are weak and experts are far.</dd></div>
+    <div><dt>Learning</dt><dd>Exploring difficult technical ideas until I can explain them, including the parts that do not work yet.</dd></div>
+    <div><dt>Sharing</dt><dd>Teaching, organising and opening doors, so that other students get a turn too.</dd></div>
+  </dl>
+</section>
+
+<section class="wrap section split" aria-labelledby="thinking-title">
+  <div>
+    <h2 id="thinking-title">What I'm thinking about</h2>
+    <p class="muted">Questions I'm exploring, problems I'm trying to solve, and ideas I haven't finished yet.</p>
+  </div>
+  {% include thinking.html %}
+</section>
+
+<section class="wrap section closing" aria-labelledby="closing-title">
+  <h2 id="closing-title">If one of these questions is yours too, I'd like to talk.</h2>
+  <p class="actions"><a class="button" href="{{ '/contact/' | relative_url }}">Get in touch</a></p>
+</section>

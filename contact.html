@@ -1,0 +1,47 @@
+---
+layout: page
+title: Contact
+permalink: /contact/
+heading: Contact and collaboration
+lede: I'm glad to hear from researchers, educators, developers and students.
+---
+<section class="wrap split chapter">
+  <div>
+    <h2>I'd welcome</h2>
+    <ul class="plain">
+      <li>Research collaborations</li>
+      <li>Educational technology projects</li>
+      <li>Open-source contributions</li>
+      <li>Technical discussions</li>
+      <li>Mentorship and academic opportunities</li>
+    </ul>
+    <p class="profiles">
+      <a href="https://t.me/{{ site.data.profile.telegram }}">Telegram @{{ site.data.profile.telegram }}</a>
+      <a href="https://github.com/{{ site.data.profile.github }}">GitHub</a>
+    </p>
+  </div>
+  <div>
+    <form class="contact" data-telegram="{{ site.data.profile.telegram }}" novalidate>
+      <label for="c-name">Your name</label>
+      <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+      <label for="c-topic">About</label>
+      <select id="c-topic" name="topic">
+        <option>Research collaboration</option>
+        <option>Educational technology project</option>
+        <option>Open-source contribution</option>
+        <option>Technical discussion</option>
+        <option>Mentorship or academic opportunity</option>
+      </select>
+      <label for="c-message">Message</label>
+      <textarea id="c-message" name="message" rows="6" maxlength="1200" required></textarea>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <p class="actions">
+        <button type="submit" class="button">Continue in Telegram</button>
+        <button type="button" class="button ghost" data-copy>Copy message</button>
+      </p>
+      <p class="muted small">This opens Telegram with your message filled in. Nothing is sent until you press send there, and this website stores nothing.</p>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <noscript><p>The form needs JavaScript. You can write to me directly on <a href="https://t.me/{{ site.data.profile.telegram }}">Telegram</a>.</p></noscript>
+  </div>
+</section>

@@ -1,0 +1,30 @@
+- group: Competitions
+  items:
+    - year: 2026
+      title: Bronze Medal, Pan-African Informatics Olympiad
+      detail: Ethiopian National Team
+    - year: 2026
+      title: Winner and Global Nominee, NASA Space Apps Challenge
+      detail: Team HANOS
+    - year: 2023
+      title: Gold Medal, Advanced STEAM Olympiad
+      detail: Oromia Education Bureau, Mathematics and Sciences
+    - year: ""
+      title: First Place, YoursTech Academy Programming Contest
+      detail: $1,000 award
+- group: Awards
+  items:
+    - year: 2025
+      title: Ibnu Khaldun Stars Award, Gold
+      detail: Top 10 of more than 585,000 students
+- group: Examinations and study
+  items:
+    - year: 2025
+      title: Secondary school graduation
+      detail: Academic average 95.39/100, ranked 3rd of 125
+    - year: 2025
+      title: Ethiopian University Entrance Examination
+      detail: 576.25 out of 600
+    - year: ""
+      title: SAT
+      detail: Score of 1540

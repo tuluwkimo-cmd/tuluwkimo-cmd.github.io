@@ -1,0 +1,39 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{% if page.url == "/" %}{% assign full_title = "Tulu Wario Kimo — Building technology that brings knowledge closer" %}{% else %}{% assign full_title = page.title | append: " — Tulu Wario Kimo" %}{% endif %}
+{% assign desc = page.description | default: page.summary | default: page.lede | default: site.description | strip_newlines %}
+<title>{{ full_title | escape }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tulu Wario Kimo">
+<meta property="og:title" content="{{ full_title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/social-card.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/img/touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Tulu Wario Kimo",
+  "url": {{ '/' | absolute_url | jsonify }},
+  "image": {{ '/assets/img/portrait.webp' | absolute_url | jsonify }},
+  "description": {{ site.description | strip_newlines | jsonify }},
+  "address": {"@type": "PostalAddress", "addressRegion": "Oromia", "addressCountry": "ET"},
+  "alumniOf": "Ifa Boru Special Boarding Secondary School",
+  "knowsAbout": ["Computer science", "Artificial intelligence", "Machine learning", "Mathematics", "Educational technology"],
+  "sameAs": ["https://github.com/{{ site.data.profile.github }}", "https://t.me/{{ site.data.profile.telegram }}"]
+}
+</script>
+{% endif %}

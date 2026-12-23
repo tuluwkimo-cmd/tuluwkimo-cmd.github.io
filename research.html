@@ -1,0 +1,53 @@
+---
+layout: page
+title: Research interests
+permalink: /research/
+heading: Research and technical interests
+lede: Areas I am exploring. These are interests and experiences, not claims of professional expertise in every one of them.
+---
+<section class="wrap split chapter">
+  <h2>Exploring</h2>
+  <dl class="beyond">
+    {% for i in site.data.research.interests %}
+    <div><dt>{{ i.name }}</dt><dd>{{ i.note }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section class="wrap section split">
+  <h2>Experience</h2>
+  <div class="prose">
+    {% for x in site.data.research.experience %}
+    <h3>{{ x.place }}</h3>
+    <p class="eyebrow">{{ x.role }}</p>
+    <p>{{ x.text }}</p>
+    {% endfor %}
+  </div>
+</section>
+
+{% if site.data.research.publications.size > 0 %}
+<section class="wrap section split">
+  <h2>Publications</h2>
+  <ul class="entries">
+    {% for p in site.data.research.publications %}
+    <li><span class="when">{{ p.year }}</span><div><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3><p>{{ p.detail }}</p></div></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if site.data.research.updates.size > 0 %}
+<section class="wrap section split">
+  <h2>Updates</h2>
+  <ul class="entries">
+    {% for u in site.data.research.updates %}
+    <li><span class="when">{{ u.date }}</span><div><h3>{{ u.title }}</h3><p>{{ u.text }}</p></div></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="wrap section split">
+  <h2>Open questions</h2>
+  {% include thinking.html %}
+</section>
