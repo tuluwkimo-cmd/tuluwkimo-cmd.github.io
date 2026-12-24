@@ -13,10 +13,8 @@ facts:
 - label: Field diagnostic precision
   value: 88%
 links:
-- label: Code for the later Android app
-  url: https://github.com/tuluwkimo-cmd/crop-disease-leaf-diagnostics
-- label: Download that app
-  url: https://github.com/tuluwkimo-cmd/crop-disease-leaf-diagnostics/releases/latest
+- label: Download the Android app (30 MB)
+  url: /download/leaf-diagnostics.apk
 gallery_title: Screenshots
 gallery_note: From the later public Android app, not the original classifier.
 gallery:
