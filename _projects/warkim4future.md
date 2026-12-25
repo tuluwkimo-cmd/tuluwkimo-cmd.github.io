@@ -27,7 +27,7 @@ tags:
 - Low bandwidth
 why: Students often hear about exams, registration and opportunities late, or not at all, so I started a place to gather that information and name where it came from.
 how:
-- A searchable directory of 521 schools from OpenStreetMap, each marked as not yet confirmed by the school.
+- A searchable directory of 521 schools from OpenStreetMap.
 - Study resources by subject, and opportunities checked on the organisers' own pages.
 - Light pages for small phones and slow connections.
 ---
