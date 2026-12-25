@@ -20,7 +20,7 @@ Edit or add a file here on GitHub and commit. The site rebuilds by itself, usual
 | Timeline | `_data/timeline.yml` |
 | Leadership roles | `_data/leadership.yml` |
 | Subjects studied | `_data/learning.yml` |
-| Skills | `_data/skills.yml` |
+| Skills (name, level, logo) | `_data/skills.yml`, logos in `assets/img/skills/` |
 | Beyond the Code | `_data/beyond.yml` |
 | Story text | `story.html` |
 | Home introduction | `index.html` |

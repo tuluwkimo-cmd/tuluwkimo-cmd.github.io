@@ -9,7 +9,6 @@ title: Home
   <div class="about">
     <div>
       <p class="statement">I'm Tulu Wario Kimo, from Koriftu, a rural village in Oromia, Ethiopia. I build AI tools and offline apps, teach rural students, and want to study computer science and become an AI researcher.</p>
-      <ul class="chips">{% for g in site.data.skills %}{% for s in g.items %}<li>{{ s }}</li>{% endfor %}{% endfor %}</ul>
       <p><a class="more" href="{{ '/learning/' | relative_url }}">What I study on my own &rarr;</a></p>
     </div>
     <dl class="quick">
@@ -19,6 +18,7 @@ title: Home
       <div><dt>Next</dt><dd>Computer science and AI research</dd></div>
     </dl>
   </div>
+  {% include skills.html %}
 </section>
 
 {% include film.html %}

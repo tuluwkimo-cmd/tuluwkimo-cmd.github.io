@@ -61,7 +61,7 @@ description: Résumé of Tulu Wario Kimo — education, research experience, pro
   <section>
     <h2>Skills</h2>
     <ul>
-      {% for g in site.data.skills %}<li><strong>{{ g.group }}:</strong> {{ g.items | join: ", " }}</li>{% endfor %}
+      {% for g in site.data.skills %}<li><strong>{{ g.group }}:</strong> {{ g.items | map: "name" | join: ", " }}</li>{% endfor %}
     </ul>
   </section>
 

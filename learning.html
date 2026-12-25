@@ -10,14 +10,7 @@ banner: notes
 <section class="wrap block">
   <p class="kicker">Skills</p>
   <h2>What I work with</h2>
-  <ul class="mosaic wide">
-    {% for g in site.data.skills %}
-    <li class="tone-{% cycle 'navy', 'forest', 'teal' %}">
-      <h3>{{ g.group }}</h3>
-      <ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul>
-    </li>
-    {% endfor %}
-  </ul>
+  {% include skills.html %}
 </section>
 
 <section class="block thinking">

@@ -1,0 +1,16 @@
+<div class="skillset">
+  {% for g in site.data.skills %}
+  <h3>{{ g.group }}</h3>
+  <ul class="skill-grid">
+    {% for s in g.items %}
+    <li>
+      <div class="skill-tile">
+        <span class="skill-logo"><img src="{{ '/assets/img/skills/' | append: s.icon | append: '.svg' | relative_url }}" alt="" width="46" height="46" loading="lazy"></span>
+        <span class="skill-level{% if s.level != 'Confident' %} soft{% endif %}">{{ s.level }}</span>
+      </div>
+      <p>{{ s.name }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</div>

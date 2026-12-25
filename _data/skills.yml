@@ -1,6 +1,35 @@
+# level: "Confident", "Working knowledge" or "Spoken". icon: a file name in assets/img/skills/.
 - group: Programming
-  items: [Python, C++, Java]
+  items:
+  - { name: Python, level: Confident, icon: python }
+  - { name: Java, level: Working knowledge, icon: java }
+  - { name: "C++", level: Working knowledge, icon: cplusplus }
+- group: Web and databases
+  items:
+  - { name: HTML, level: Confident, icon: html5 }
+  - { name: CSS, level: Confident, icon: css3 }
+  - { name: JavaScript, level: Confident, icon: javascript }
+  - { name: React, level: Working knowledge, icon: react }
+  - { name: MySQL, level: Confident, icon: mysql }
 - group: AI and research
-  items: [PyTorch, MobileNetV2, Machine learning, Computer vision, NLP data processing]
-- group: Development
-  items: [Android with Python and Kivy, Telegram bot development, Data analysis, Mathematical modelling]
+  items:
+  - { name: PyTorch, level: Working knowledge, icon: pytorch }
+  - { name: MobileNetV2, level: Working knowledge, icon: mobilenet }
+  - { name: Machine learning, level: Working knowledge, icon: machine-learning }
+  - { name: Computer vision, level: Working knowledge, icon: vision }
+  - { name: NLP data processing, level: Working knowledge, icon: nlp }
+  - { name: Data analysis, level: Working knowledge, icon: data }
+  - { name: Mathematical modelling, level: Working knowledge, icon: modelling }
+- group: Apps and tools
+  items:
+  - { name: Android with Python and Kivy, level: Confident, icon: android }
+  - { name: Telegram bot development, level: Working knowledge, icon: telegram }
+  - { name: Git, level: Working knowledge, icon: git }
+  - { name: GitHub, level: Working knowledge, icon: github }
+  - { name: Video editing, level: Working knowledge, icon: video }
+- group: Teaching and languages
+  items:
+  - { name: Teaching and mentoring, level: Confident, icon: teaching }
+  - { name: Afaan Oromo, level: Spoken, icon: oromo }
+  - { name: Amharic, level: Spoken, icon: amharic }
+  - { name: English, level: Spoken, icon: english }
