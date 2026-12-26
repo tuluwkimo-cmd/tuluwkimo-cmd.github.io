@@ -51,7 +51,7 @@ a { color: inherit; text-decoration-color: var(--amber); text-underline-offset: 
 .site-head { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--rule); }
 .head-row { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.5rem; min-height: 66px; }
 .brand { display: flex; align-items: center; gap: .6rem; font: 600 1.15rem var(--serif); text-decoration: none; margin-right: auto; }
-.monogram { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 .55rem; border-radius: 9px; background: var(--navy); color: var(--sun); font: 700 .95rem var(--serif); letter-spacing: .03em; }
+.brand-logo { height: 40px; width: auto; border-radius: 9px; }
 .head-tools { display: flex; gap: .5rem; order: 3; align-items: center; }
 .resume-btn { font: 600 .88rem var(--sans); border: 1.5px solid var(--amber); color: var(--amber); border-radius: 8px; padding: .4rem .85rem; text-decoration: none; }
 .resume-btn:hover { background: var(--amber); color: var(--paper); }
@@ -76,8 +76,8 @@ html[lang="am"] { --serif: "Fraunces", "Noto Serif Ethiopic", "Noto Sans Ethiopi
 .head-tools { margin-left: auto; gap: .4rem; }
 .head-tools .tool { padding: 0 .55rem; }
 .resume-btn { padding: .4rem .7rem; }
-/* Between tablet and wide screens the monogram stands for the name, so the header stays on one line. */
-@media (min-width: 961px) and (max-width: 1179px) { .brand span:not(.monogram) { display: none; } }
+/* Between tablet and wide screens the logo stands for the name, so the header stays on one line. */
+@media (min-width: 961px) and (max-width: 1179px) { .brand span { display: none; } }
 /* Buttons and chips */
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 0; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .6rem 1.35rem; border: 1.5px solid var(--navy); border-radius: 10px; background: var(--navy); color: var(--cream); font: 600 .93rem var(--sans); text-decoration: none; cursor: pointer; transition: transform .2s, box-shadow .2s, background-color .2s; }
