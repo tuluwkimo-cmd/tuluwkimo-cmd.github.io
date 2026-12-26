@@ -56,6 +56,10 @@
   function open(state) {
     menu.hidden = !state;
     button.setAttribute('aria-expanded', String(state));
+    // Open towards the side of the screen that has room.
+    menu.style.left = 'auto';
+    menu.style.right = '0';
+    if (state && menu.getBoundingClientRect().left < 8) { menu.style.left = '0'; menu.style.right = 'auto'; }
   }
 
   document.addEventListener('click', function (e) {
