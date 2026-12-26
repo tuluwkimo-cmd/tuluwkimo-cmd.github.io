@@ -481,6 +481,8 @@ path.line { stroke: var(--green); stroke-width: 4; fill: none; stroke-linecap: r
 }
 
 /* Skill tiles: a tall rounded plate with the logo, the level under it and the name below. */
+.skills-title { margin: 3.5rem 0 0; text-align: center; }
+section:first-child > .skills-title { margin-top: 0; }
 .skillset h3 { font: 500 .82rem var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--amber); margin: 2.25rem 0 1rem; }
 .skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.4rem, 1fr)); gap: 1.25rem .9rem; list-style: none; padding: 0; margin: 0; }
 .skill-grid li { text-align: center; }
