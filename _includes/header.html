@@ -6,6 +6,17 @@
     </a>
     <div class="head-tools">
       <a class="resume-btn" href="{{ '/resume/' | relative_url }}">Résumé</a>
+      <div class="lang">
+        <button type="button" class="tool lang-btn" aria-expanded="false" aria-label="Change language">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+          <span class="lang-code">En</span>
+        </button>
+        <ul class="lang-menu" hidden>
+          <li><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button></li>
+          <li><button type="button" data-lang="om" lang="om" aria-pressed="false">Afaan Oromoo</button></li>
+          <li><button type="button" data-lang="am" lang="am" aria-pressed="false">አማርኛ</button></li>
+        </ul>
+      </div>
       <button type="button" class="tool theme-btn" aria-label="Switch between light and dark">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5 a8.5 8.5 0 0 1 0 17 Z" fill="currentColor"/></svg>
       </button>

@@ -57,6 +57,15 @@ a { color: inherit; text-decoration-color: var(--amber); text-underline-offset: 
 .resume-btn:hover { background: var(--amber); color: var(--paper); }
 .tool { font: 500 .85rem var(--sans); color: inherit; background: none; border: 1px solid var(--rule); border-radius: 8px; min-height: 38px; min-width: 38px; padding: 0 .7rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
 .menu-btn { display: none; }
+.lang { position: relative; display: none; }
+.js .lang { display: block; }
+.lang-btn { gap: .4rem; }
+.lang-menu { position: absolute; right: 0; top: calc(100% + .4rem); z-index: 50; min-width: 10.5rem; margin: 0; padding: .35rem; list-style: none; background: var(--card); border: 1px solid var(--rule); border-radius: 10px; box-shadow: 0 12px 28px rgba(15, 27, 52, .22); }
+.lang-menu[hidden] { display: none; }
+.lang-menu button { width: 100%; text-align: left; font: 500 .9rem var(--sans); color: var(--ink); background: none; border: 0; border-radius: 7px; padding: .55rem .7rem; cursor: pointer; }
+.lang-menu button:hover { background: var(--sand); }
+.lang-menu button[aria-pressed="true"] { font-weight: 700; color: var(--amber); }
+html[lang="am"] { --serif: "Fraunces", "Noto Serif Ethiopic", "Noto Sans Ethiopic", Nyala, Ebrima, serif; --sans: "Inter", "Noto Sans Ethiopic", Nyala, Ebrima, system-ui, sans-serif; --mono: "JetBrains Mono", "Noto Sans Ethiopic", Nyala, Ebrima, monospace; }
 #nav ul { display: flex; flex-wrap: wrap; gap: .25rem 1.35rem; list-style: none; margin: 0; padding: 0; font-size: .92rem; font-weight: 500; }
 #nav a { text-decoration: none; color: var(--ink-2); padding: .4rem 0; display: inline-block; background: linear-gradient(var(--amber), var(--amber)) left bottom / 0 2px no-repeat; transition: background-size .3s, color .2s; }
 #nav a:hover, #nav a[aria-current="page"] { color: var(--ink); background-size: 100% 2px; }
