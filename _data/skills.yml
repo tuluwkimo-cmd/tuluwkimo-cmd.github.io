@@ -1,4 +1,4 @@
-# level: "Confident", "Working knowledge" or "Spoken". icon: a file name in assets/img/skills/.
+# level: "Confident", "Working knowledge", "Basic" or "Spoken". icon: a file name in assets/img/skills/.
 - group: Programming
   items:
   - { name: Python, level: Confident, icon: python }
@@ -33,3 +33,4 @@
   - { name: Afaan Oromo, level: Spoken, icon: oromo }
   - { name: Amharic, level: Spoken, icon: amharic }
   - { name: English, level: Spoken, icon: english }
+  - { name: Arabic, level: Basic, icon: arabic }
