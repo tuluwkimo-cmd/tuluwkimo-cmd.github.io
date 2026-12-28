@@ -49,4 +49,4 @@ In written Afaan Oromo, a long vowel or a double consonant can change the meanin
 
 ## How well it works
 
-In tests on computer-generated mistakes, reading the neighbouring words found 77% of them, compared with 64% for counting words alone. The mistakes were not collected from real writers, and review by fluent speakers is still to come.
+In tests on computer-generated mistakes, reading the neighbouring words found 77% of them, compared with 64% for counting words alone. The mistakes were not collected from real writers. Two Afaan Oromo speakers have reviewed the project, but the test figures have not been checked by speakers.
